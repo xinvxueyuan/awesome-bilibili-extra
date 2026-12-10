@@ -1,0 +1,109 @@
+name: Classify and archive list entries
+
+on:
+  schedule:
+    - cron: '23 1 * * 0'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: '发布自动归档分支（不写入 main 或修改 RAW_DATA）'
+        type: boolean
+        default: false
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/project-status.yml'
+      - 'src/project-status.js'
+      - 'src/archive-projects.js'
+      - 'src/sort-format.js'
+      - 'src/load-status-snapshot.sh'
+      - 'src/publish-status-snapshot.sh'
+      - 'PROJECT_STATUS_OVERRIDES.json'
+      - 'README_RAW.md'
+      - 'RAW_DATA/**'
+      - 'test/**'
+      - 'package-lock.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: project-status-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit
+      - run: node --test test/project-status.test.js test/archive-projects.test.js test/status-render.test.js
+      - run: bash test/status-workflow.sh
+
+  preview:
+    if: github.event_name == 'workflow_dispatch' && !inputs.publish
+    needs: test
+    runs-on: ubuntu-latest
+    # 681 sources × 15 seconds / 3 workers = 56m45s; leave room for setup and rendering.
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit
+      - run: bash src/load-status-snapshot.sh
+      - name: Render the proposed snapshot in the temporary checkout
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node src/archive-projects.js --apply
+          node src/sort-format.js
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: project-status-preview
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            PROJECT_STATUS.json
+            STATUS_ARCHIVE.md
+            README.md
+
+  publish:
+    if: >-
+      github.repository == 'xinvxueyuan/awesome-bilibili-extra' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
+    needs: test
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    # 681 sources × 15 seconds / 3 workers = 56m45s; leave room for setup and rendering.
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit
+      - name: Load previous published snapshot
+        id: previous
+        run: bash src/load-status-snapshot.sh --require-existing
+      - name: Refresh archive and render README
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node src/archive-projects.js --apply
+          node src/sort-format.js
+      - name: Publish snapshot without touching main
+        env:
+          PREVIOUS: ${{ steps.previous.outputs.sha }}
+        run: bash src/publish-status-snapshot.sh
