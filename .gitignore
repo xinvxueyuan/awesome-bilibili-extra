@@ -3,3 +3,7 @@ node_modules/
 message.txt
 
 test/
+
+# Local archive transaction and recovery data
+/.project-status-apply.lock
+/.project-status-apply.lock.*.done

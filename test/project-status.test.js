@@ -112,7 +112,9 @@ test('timeout, truncated / excessive / malformed JSON are not evidence',async()=
 
 test('require both explicit author markers; ordinary names / descriptions / age alone cannot retire projects',async()=>{
   const fields={id:39, deleted:false, name:'B站防剧透进度条@Deprecated', version:'2.5.12@Deprecated.20220706'};
-  assert.equal((await probe(GF,[json(fields)])).result.status,'deprecated');
+  for (const version of ['1.0.0@Deprecated', '2.5.12@Deprecated.20240101', fields.version]) {
+    assert.equal((await probe(GF,[json({...fields,version})])).result.status,'deprecated',version);
+  }
   assert.equal((await probe(GF,[json({...fields,deleted:true})])).result.status,'disabled');
   for(const weaker of [{name:'deprecated API support'},{version:'2.5.12'},
       {name:'@Deprecated is a term'},{version:'2.5.12@DeprecatedUndo'}, {name:null,description:'no longer maintained'}]) {

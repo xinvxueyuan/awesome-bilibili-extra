@@ -3,7 +3,7 @@
 // The input catalogue is never rewritten. All output paths are fixed.
 const fs = require('node:fs');
 const path = require('node:path');
-const { createHash } = require('node:crypto');
+const { createHash, randomUUID } = require('node:crypto');
 const { parse } = require('yaml');
 
 const STATUSES = new Set(['active', 'archived', 'disabled', 'moved', 'not_found', 'unknown', 'deprecated']);
@@ -73,29 +73,37 @@ function validateOverrides(doc = NEW()) {
     const repo = key.startsWith('github:') ? key.slice(7) : '';
     const gf = key.startsWith('greasyfork:') ? key.slice('greasyfork:'.length) : '';
     if (!(GH_PATH.test(repo) && repo === repo.toLowerCase() || GF_ID.test(gf)) || !o || o.status !== 'discontinued' ||
-        !/^[1-9]\d{0,19}$/.test(String(o.projectId)) || !safeDay(o.reviewedOn) ||
-        typeof o.evidenceUrl !== 'string' || !/^https:\/\/(?:github\.com|greasyfork\.org)\//i.test(o.evidenceUrl) ||
-        /[\s<>()[\]\\|]/.test(o.evidenceUrl)) throw new Error('无效的人工复核记录：'+key);
-    const proof = new URL(o.evidenceUrl);
-    if (gf) {
-      const m = /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?scripts\/([1-9]\d*)(?:-[^/]+)?\/?$/i.exec(proof.pathname);
-      if (proof.origin !== 'https://greasyfork.org' || proof.username || proof.password || proof.search ||
-          proof.hash || !m || m[1] !== gf || String(o.projectId) !== gf || /%(?:2f|5c|0d|0a)/i.test(proof.pathname))
-        throw new Error('复核证据不属于原脚本：'+key);
-      continue;
-    }
-    const [,owner,name,...parts] = proof.pathname.split('/');
-    const suffix = parts.join('/');
-    if (proof.origin !== 'https://github.com' || proof.username || proof.password || proof.search ||
-        [owner,name].join('/').toLowerCase() !== repo ||
-        !/^(?:blob\/[0-9a-f]{40}\/.+|issues\/\d+|discussions\/\d+|releases\/tag\/[^/]+)$/.test(suffix) ||
-        proof.hash && !/^#[A-Za-z0-9_-]+$/.test(proof.hash) ||
-        /%(?:2f|5c|0d|0a)/i.test(proof.pathname)) throw new Error('复核证据不属于原仓库：'+key);
+        !/^[1-9]\d{0,19}$/.test(String(o.projectId)) || !safeDay(o.reviewedOn)) throw new Error('无效的人工复核记录：'+key);
+    validateEvidence(key, o.projectId, o.evidenceUrl);
   }
   return doc.projects;
 }
 
-function advance(obs, old, source, day, override) {
+function validateEvidence(key, projectId, evidenceUrl) {
+  const [source,locator] = key.split(':');
+  const repo = source === 'github' && GH_PATH.test(locator) && locator, gf = source === 'greasyfork' && GF_ID.test(locator) && locator;
+  if ((!repo && !gf) || typeof evidenceUrl !== 'string' || !/^https:\/\/(?:github\.com|greasyfork\.org)\//i.test(evidenceUrl) ||
+      /[\s<>()[\]\\|\x00-\x1f\x7f]/.test(evidenceUrl))
+    throw new Error('无效的停维证据：'+key);
+  const proof = new URL(evidenceUrl);
+  if (gf) {
+    const m = /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?scripts\/([1-9]\d*)(?:-[^/]+)?\/?$/i.exec(proof.pathname);
+    if (proof.origin !== 'https://greasyfork.org' || proof.username || proof.password || proof.search ||
+        proof.hash || !m || m[1] !== gf || String(projectId) !== gf || /%(?:2f|5c|0d|0a)/i.test(proof.pathname))
+      throw new Error('复核证据不属于原脚本：'+key);
+    return;
+  }
+  const [,owner,name,...parts] = proof.pathname.split('/');
+  const suffix = parts.join('/');
+  if (proof.origin !== 'https://github.com' || proof.username || proof.password || proof.search ||
+      [owner,name].join('/').toLowerCase() !== repo ||
+      !/^(?:blob\/[0-9a-f]{40}\/.+|issues\/\d+|discussions\/\d+|releases\/tag\/[^/]+)$/.test(suffix) ||
+      proof.hash && !/^#[A-Za-z0-9_-]+$/.test(proof.hash) ||
+      /%(?:2f|5c|0d|0a)/i.test(proof.pathname)) throw new Error('复核证据不属于原仓库：'+key);
+}
+
+function advance(obs, old, key, day, override) {
+  const source = key.split(':',1)[0];
   if (!obs || !STATUSES.has(obs.status)) throw new Error('Unrecognized checker status');
   const r = {status:obs.status};
   if (obs.source && obs.source !== source && source !== 'unknown') throw new Error('Checker source mismatch');
@@ -111,15 +119,23 @@ function advance(obs, old, source, day, override) {
     r.status = 'unknown'; r.reason = 'identity_changed'; r.observedProjectId = r.projectId;
     r.projectId = oldId;
   } else if (!r.projectId && oldId && ['unknown','not_found'].includes(r.status)) r.projectId = oldId;
-  const canon = !identityMismatch && canonicalLink(obs.canonicalUrl, source);
+  const uncertain = r.status === 'unknown' || r.status === 'not_found';
+  // Only a positive observation may introduce a destination. An inconclusive
+  // scan (including a replacement slug) retains evidence for the anchored ID,
+  // never the destination of an unrelated or unverified observation.
+  const canon = uncertain
+    ? oldId && canonicalLink(old.canonicalUrl, source)
+    : canonicalLink(obs.canonicalUrl, source);
   if (canon) r.canonicalUrl = canon;
   if (r.status === 'moved' && !canon) throw new Error('Missing verified canonical URL');
-  if (r.status === 'unknown' || r.status === 'not_found') {
-    if (isArchived(old)) {
-      const last = ARCHIVE.has(old.status) ? old.status : old.lastConfirmedArchive;
-      if (last !== 'discontinued') r.lastConfirmedArchive = last;
-      else if (override && old.projectId === String(override.projectId)) {
-        r.lastConfirmedArchive = last; r.projectId = old.projectId; r.evidenceUrl = override.evidenceUrl;
+  if (uncertain && isArchived(old)) {
+    const last = ARCHIVE.has(old.status) ? old.status : old.lastConfirmedArchive;
+    r.lastConfirmedArchive = last;
+    if (last === 'discontinued' && oldId) {
+      const proof = override && oldId === String(override.projectId) ? override.evidenceUrl : old.evidenceUrl;
+      if (proof !== undefined) {
+        validateEvidence(key, oldId, proof);
+        r.evidenceUrl = proof;
       }
     }
   }
@@ -168,7 +184,7 @@ async function auditCatalog(rows, previous = NEW(), options = {}) {
         obs = await check(url, {githubToken: options.githubToken, fetchImpl:options.fetchImpl});
         if (obs.httpStatus === 429 || /rate_limit/.test(obs.reason || '')) limited.add(source);
       }
-      results[idx] = [key,advance(obs, previous.projects[key], source, day, overrides[key])];
+      results[idx] = [key,advance(obs, previous.projects[key], key, day, overrides[key])];
     }
   }
   const n = options.concurrency ?? 3;
@@ -229,7 +245,9 @@ function renderArchive(rows, state) {
     for (const row of subset) {
       const r = state.projects[sourceKey(row)], url = officialUrl(row);
       const display = url ? '['+esc(row.name)+']('+url+')' : esc(row.name);
-      const m = r.status === 'moved' && canonicalLink(r.canonicalUrl,row.from) ? '[新地址]('+r.canonicalUrl+')；' : '';
+      const canon = canonicalLink(r.canonicalUrl,row.from);
+      const m = url && canon && canon.toLowerCase() !== url.toLowerCase()
+        ? '['+(['unknown','not_found'].includes(r.status) ? '上次核实的新地址' : '新地址')+']('+canon+')；' : '';
       const h = r.lastConfirmedArchive ? '上次：'+LABELS[r.lastConfirmedArchive]+'；' : '';
       const d = r.firstNotFoundDay ? '；首次 '+r.firstNotFoundDay+(r.recheckedDay?'，复核 '+r.recheckedDay:'') : '';
       const proof = r.evidenceUrl && (r.status === 'discontinued' || r.lastConfirmedArchive === 'discontinued') ?
@@ -247,22 +265,84 @@ function readOptional(file) {
   catch (e) { if (e.code === 'ENOENT') return null; throw e; }
 }
 
+const LOCK = '.project-status-apply.lock';
+
+function applyChanges(lock, changes) {
+  if (!changes.length) return;
+  const entries = changes.map(([target,data,old]) => ({target,data,name:path.basename(target),exists:old !== null}));
+  // Stage both replacements and backups first. The manifest is created last:
+  // if it does not exist, no destination has been touched.
+  const paths = name => path.join(lock,name);
+  for (const {target,data,name,exists} of entries) {
+    if (exists) fs.copyFileSync(target, paths(name+'.old'), fs.constants.COPYFILE_EXCL);
+    fs.writeFileSync(paths(name+'.new'),data,{flag:'wx'});
+  }
+  fs.writeFileSync(paths('manifest.tmp'),JSON.stringify(Object.fromEntries(entries.map(e=>[e.name,e.exists])))+'\n',{flag:'wx'});
+  fs.renameSync(paths('manifest.tmp'), paths('recovery.json'));
+  const installed = [];
+  try {
+    for (const e of entries) {
+      fs.renameSync(paths(e.name+'.new'), e.target);
+      installed.push(e);
+    }
+  } catch (cause) {
+    try {
+      for (const {target,name,exists} of installed.reverse()) {
+        if (exists) {
+          fs.copyFileSync(paths(name+'.old'), paths(name+'.restore'), fs.constants.COPYFILE_EXCL);
+          fs.renameSync(paths(name+'.restore'),target);
+        } else fs.unlinkSync(target);
+      }
+    } catch (err) {
+      const failure = new Error('回滚失败，请按 '+LOCK+'/recovery.json 恢复输出：'+err.message,{cause});
+      failure.keepLock = true;
+      throw failure;
+    }
+    throw cause;
+  }
+}
+
 async function run(root, mode='preview', options={}) {
   if (!['preview','apply','check'].includes(mode)) throw new Error('Unknown mode');
+  const lock = path.join(root,LOCK);
+  if (mode !== 'apply') {
+    if (fs.existsSync(lock)) throw new Error('已有或中断的 --apply：'+LOCK);
+    return scan(root,options);
+  }
+  // Lock before reading the previous state; otherwise overlapping scans can
+  // both compute changes from the same old snapshot. Never steal a stale lock.
+  try { fs.mkdirSync(lock,{mode:0o700}); }
+  catch (e) { if (e.code === 'EEXIST') throw new Error('已有或中断的 --apply：'+LOCK); throw e; }
+  let keepLock = false;
+  try {
+    fs.writeFileSync(path.join(lock,'owner.json'),JSON.stringify({pid:process.pid,host:require('node:os').hostname()})+'\n',{flag:'wx'});
+    return await scan(root,options,lock);
+  } catch (e) {keepLock = e.keepLock === true; throw e;}
+  finally {
+    if (!keepLock) {
+      // Drop the lock atomically before discarding recovery data: a crash in
+      // cleanup must not leave a visible manifest with only half its backups.
+      const done = lock+'.'+randomUUID()+'.done';
+      fs.renameSync(lock,done);
+      fs.rmSync(done,{recursive:true});
+    }
+  }
+}
+
+async function scan(root,options,lock) {
   const rows = readCatalog(root);
-  const file = path.join(root,'PROJECT_STATUS.json'), oldJSON = readOptional(file);
+  const file = path.join(root,'PROJECT_STATUS.json'), archiveFile = path.join(root,'STATUS_ARCHIVE.md');
+  if (lock) for (const name of [file,archiveFile]) {
+    const stat = fs.lstatSync(name,{throwIfNoEntry:false});
+    if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+name);
+  }
+  const oldJSON = readOptional(file), oldArchive = readOptional(archiveFile);
   const rawOverrides = readOptional(path.join(root,'PROJECT_STATUS_OVERRIDES.json'));
   const overrides = rawOverrides === null ? NEW() : JSON.parse(rawOverrides);
   const state = await auditCatalog(rows, oldJSON === null ? NEW() : JSON.parse(oldJSON), {...options,overrides});
   const json = JSON.stringify(state,null,2)+'\n', md = renderArchive(rows,state);
-  const archiveFile = path.join(root,'STATUS_ARCHIVE.md');
-  const changes = [[file,json,oldJSON],[archiveFile,md,readOptional(archiveFile)]].filter(([,data,old]) => data !== old);
-  if (mode === 'apply') for (const [target,data] of changes) {
-    // rename replaces the generated path, rather than following a symlink at the destination.
-    const tmp = target + '.' + require('node:crypto').randomUUID() + '.tmp';
-    try {fs.writeFileSync(tmp,data,{flag:'wx'}); fs.renameSync(tmp,target);}
-    finally {try {fs.unlinkSync(tmp);} catch (e) {if (e.code !== 'ENOENT') throw e;}}
-  }
+  const changes = [[file,json,oldJSON],[archiveFile,md,oldArchive]].filter(([,data,old]) => data !== old);
+  if (lock) applyChanges(lock,changes);
   return {total:rows.length,unique:Object.keys(state.projects).length,counts:summarize(rows,state),changed:changes.map(x=>path.basename(x[0]))};
 }
 
@@ -274,4 +354,4 @@ if (require.main === module) {
     console.log(JSON.stringify(result)); if (mode === 'check' && result.changed.length) process.exitCode=1;
   }).catch(e => { console.error(e.message); process.exitCode=1; });
 }
-module.exports = {sourceKey,isArchived,officialUrl,readCatalog,auditCatalog,renderArchive,summarize,run};
+module.exports = {STATUS_APPLY_LOCK:LOCK,sourceKey,isArchived,officialUrl,readCatalog,auditCatalog,renderArchive,summarize,run};
