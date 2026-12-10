@@ -3,7 +3,7 @@
 // The input catalogue is never rewritten. All output paths are fixed.
 const fs = require('node:fs');
 const path = require('node:path');
-const { createHash, randomUUID } = require('node:crypto');
+const { createHash } = require('node:crypto');
 const { parse } = require('yaml');
 
 const STATUSES = new Set(['active', 'archived', 'disabled', 'moved', 'not_found', 'unknown', 'deprecated']);
@@ -302,41 +302,81 @@ function applyChanges(lock, changes) {
   }
 }
 
-async function run(root, mode='preview', options={}) {
-  if (!['preview','apply','check'].includes(mode)) throw new Error('Unknown mode');
+// Every cooperating reader and writer uses the same exclusive directory lock.
+// A crashed owner's recovery data is never stolen. Reserve the cleanup location
+// before touching outputs; even its nested 'done' path is shorter than LOCK.
+function acquireStatusLock(root) {
   const lock = path.join(root,LOCK);
-  if (mode !== 'apply') {
-    if (fs.existsSync(lock)) throw new Error('已有或中断的 --apply：'+LOCK);
-    return scan(root,options);
-  }
-  // Lock before reading the previous state; otherwise overlapping scans can
-  // both compute changes from the same old snapshot. Never steal a stale lock.
   try { fs.mkdirSync(lock,{mode:0o700}); }
-  catch (e) { if (e.code === 'EEXIST') throw new Error('已有或中断的 --apply：'+LOCK); throw e; }
-  let keepLock = false;
+  catch (e) {
+    if (e.code === 'EEXIST') throw new Error('已有或中断的归档操作（--apply、检查或 README），保留现有输出：'+LOCK);
+    throw e;
+  }
+  let cleanup;
   try {
-    fs.writeFileSync(path.join(lock,'owner.json'),JSON.stringify({pid:process.pid,host:require('node:os').hostname()})+'\n',{flag:'wx'});
-    return await scan(root,options,lock);
-  } catch (e) {keepLock = e.keepLock === true; throw e;}
-  finally {
-    if (!keepLock) {
-      // Drop the lock atomically before discarding recovery data: a crash in
-      // cleanup must not leave a visible manifest with only half its backups.
-      const done = lock+'.'+randomUUID()+'.done';
-      fs.renameSync(lock,done);
-      fs.rmSync(done,{recursive:true});
-    }
+    cleanup = fs.mkdtempSync(path.join(root,'.ps-gc-'));
+    fs.writeFileSync(path.join(lock,'owner.json'),JSON.stringify({
+      pid:process.pid,host:require('node:os').hostname()
+    })+'\n',{flag:'wx'});
+  } catch (e) {
+    try { fs.rmSync(lock,{recursive:true}); }
+    finally { if (cleanup) fs.rmdirSync(cleanup); }
+    throw e;
+  }
+  return {lock, release() {
+    // 'done' is absent inside our private directory (also works on Windows).
+    // Never delete recovery data while a visible lock still points at it.
+    fs.renameSync(lock,path.join(cleanup,'done'));
+    fs.rmSync(cleanup,{recursive:true});
+  }};
+}
+
+// Cleanup failures must not be silently dropped, but they must not replace the
+// error that explains why the operation failed either. Callers retry based on
+// the original cause; the lock note tells them the workspace still needs care.
+function releaseStatusLock(guard, cause) {
+  try {
+    guard.release();
+  } catch (err) {
+    const note = '状态锁未能释放，请按 PROJECT_STATUS_GUIDE.md 检查 ' + LOCK + '：' + err.message;
+    if (!cause) throw new Error(note, {cause: err});
+    throw new Error(cause.message + '；' + note, {cause});
   }
 }
 
-async function scan(root,options,lock) {
-  const rows = readCatalog(root);
+function readBaseline(root, forApply) {
   const file = path.join(root,'PROJECT_STATUS.json'), archiveFile = path.join(root,'STATUS_ARCHIVE.md');
-  if (lock) for (const name of [file,archiveFile]) {
+  if (forApply) for (const name of [file,archiveFile]) {
     const stat = fs.lstatSync(name,{throwIfNoEntry:false});
     if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+name);
   }
-  const oldJSON = readOptional(file), oldArchive = readOptional(archiveFile);
+  return {file,archiveFile,oldJSON:readOptional(file),oldArchive:readOptional(archiveFile)};
+}
+
+async function run(root, mode='preview', options={}) {
+  if (!['preview','apply','check'].includes(mode)) throw new Error('Unknown mode');
+  const guard = acquireStatusLock(root);
+  if (mode !== 'apply') {
+    let baseline;
+    try { baseline = readBaseline(root,false); }
+    catch (e) { releaseStatusLock(guard,e); throw e; }
+    releaseStatusLock(guard);
+    // Both inputs are from one generation. The offline/network scan operates
+    // on those bytes and does not hold the lock or modify generated files.
+    return scan(root,options,baseline);
+  }
+  let result;
+  try { result = await scan(root,options,readBaseline(root,true),guard.lock); }
+  catch (e) {
+    if (e.keepLock !== true) releaseStatusLock(guard,e);
+    throw e;
+  }
+  releaseStatusLock(guard);
+  return result;
+}
+
+async function scan(root,options,{file,archiveFile,oldJSON,oldArchive},lock) {
+  const rows = readCatalog(root);
   const rawOverrides = readOptional(path.join(root,'PROJECT_STATUS_OVERRIDES.json'));
   const overrides = rawOverrides === null ? NEW() : JSON.parse(rawOverrides);
   const state = await auditCatalog(rows, oldJSON === null ? NEW() : JSON.parse(oldJSON), {...options,overrides});
@@ -354,4 +394,4 @@ if (require.main === module) {
     console.log(JSON.stringify(result)); if (mode === 'check' && result.changed.length) process.exitCode=1;
   }).catch(e => { console.error(e.message); process.exitCode=1; });
 }
-module.exports = {STATUS_APPLY_LOCK:LOCK,sourceKey,isArchived,officialUrl,readCatalog,auditCatalog,renderArchive,summarize,run};
+module.exports = {STATUS_APPLY_LOCK:LOCK,acquireStatusLock,releaseStatusLock,validateState,sourceKey,isArchived,officialUrl,readCatalog,auditCatalog,renderArchive,summarize,run};

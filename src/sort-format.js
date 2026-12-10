@@ -3,19 +3,9 @@ const path = require('path');
 const pangu = require('pangu');
 const { parse } = require('yaml');
 const { addIcon } = require('./addIcon');
-const { sourceKey, isArchived, STATUS_APPLY_LOCK } = require('./archive-projects');
+const { sourceKey, isArchived, acquireStatusLock, releaseStatusLock, validateState } = require('./archive-projects');
 
-if (fs.existsSync(STATUS_APPLY_LOCK)) {
-  throw new Error('归档更新尚未完成，保留现有 README');
-}
-const content = fs.readFileSync('README_RAW.md').toString();
-const statusFile = 'PROJECT_STATUS.json';
 const snapshotBase = 'https://github.com/xinvxueyuan/awesome-bilibili-extra/blob/automation/project-status';
-const hasStatus = fs.existsSync(statusFile);
-const status = hasStatus ? JSON.parse(fs.readFileSync(statusFile, 'utf8')) : { version: 1, projects: {} };
-if (status.version !== 1 || !status.projects || typeof status.projects !== 'object' || Array.isArray(status.projects)) {
-  throw new Error('无法识别 PROJECT_STATUS.json 格式，停止生成 README');
-}
 
 function addStar(from, link) {
   if (from === 'github') {
@@ -41,12 +31,12 @@ function processDescription(text) {
   return `${pangu.spacing(text.replace(/[？！。，；?!,;]$/, '.')).replace(/\|/g, '&#124;')}${text.endsWith('.') ? '' : '.'}`
 }
 
-function processTemplate(template) {
+function processTemplate(template, status, hasStatus, root) {
   const regex = /\{\{\s*(RAW_DATA\/.*?\.yml)\s*\}\}/g;
   // A replacement function preserves literal dollar sequences in project text.
   const result = template.replace(regex, (_match, yamlPath) => {
     try {
-      const filePath = path.join(process.cwd(), yamlPath);
+      const filePath = path.join(root, yamlPath);
       const yamlContent = fs.readFileSync(filePath, 'utf8');
       const data = parse(yamlContent);
       return generateTable(data.filter(row => !isArchived(status.projects[sourceKey(row)])));
@@ -77,6 +67,26 @@ function generateTable(info) {
 ${tbody}`;
 }
 
-fs.writeFileSync('README.md', processTemplate(content));
+function renderReadme(root) {
+  const guard = acquireStatusLock(root);
+  const target = path.join(root,'README.md');
+  try {
+    const template = fs.readFileSync(path.join(root,'README_RAW.md'),'utf8');
+    const file = path.join(root,'PROJECT_STATUS.json');
+    const statusStat = fs.lstatSync(file,{throwIfNoEntry:false});
+    if (statusStat && !statusStat.isFile()) throw new Error('拒绝读取非普通状态文件：PROJECT_STATUS.json');
+    const hasStatus = statusStat !== undefined;
+    const status = hasStatus ? validateState(JSON.parse(fs.readFileSync(file,'utf8'))) : {version:1, projects:{}};
+    const previous = fs.lstatSync(target,{throwIfNoEntry:false});
+    const tmp = path.join(guard.lock,'README.md.new');
+    fs.writeFileSync(tmp,processTemplate(template, status, hasStatus, root),{flag:'wx'});
+    if (previous && previous.isFile()) fs.chmodSync(tmp, previous.mode & 0o777);
+    fs.renameSync(tmp,target);
+  } catch (e) { releaseStatusLock(guard,e); throw e; }
+  releaseStatusLock(guard);
+}
+
+if (require.main === module) renderReadme(process.cwd());
+module.exports = {renderReadme};
 
 // todo: user.js

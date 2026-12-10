@@ -226,7 +226,13 @@ test('forced termination preserves old evidence and a recovery manifest, not a p
       {check: async()=>({source:'github',status:'archived',projectId:'42'})}).catch(()=>process.exitCode=1);
   `;
   const child=require('node:child_process').spawnSync(process.execPath,['-e',script],{cwd:dir});
-  assert.ok(child.signal==='SIGKILL' || child.status!==0); // SIGKILL emulation on Windows.
+  assert.ifError(child.error);
+  if (process.platform === 'win32') assert.ok(child.signal==='SIGKILL' || (child.status !== null && child.status !== 0));
+  else assert.equal(child.signal,'SIGKILL');
+  // Assert the exact partial-write point before restoring anything. A generic
+  // early process failure is not evidence that the two outputs ever diverged.
+  assert.equal(JSON.parse(fs.readFileSync(json,'utf8')).projects['github:demo/example'].status,'archived');
+  assert.deepEqual(fs.readFileSync(md), original[1]);
   const manifest=JSON.parse(fs.readFileSync(path.join(lock,'recovery.json')));
   assert.deepEqual(manifest,{'PROJECT_STATUS.json':true,'STATUS_ARCHIVE.md':true});
   await assert.rejects(()=>run(dir,'preview',{check:fixed('active')}),/--apply/);
@@ -234,4 +240,83 @@ test('forced termination preserves old evidence and a recovery manifest, not a p
   assert.deepEqual([fs.readFileSync(json),fs.readFileSync(md)],original);
   fs.rmSync(lock,{recursive:true});
   assert.deepEqual((await run(dir,'apply',{check:fixed('active')})).changed,[]);
+});
+
+test('preview/check read both baseline files under one lock but do not block writers during the scan',async t=>{
+  const {acquireStatusLock} = require('../src/archive-projects');
+  const dir=outputFixture(t);
+  await run(dir,'apply',{check:fixed('active')});
+  for (const mode of ['preview','check']) {
+    const reads = [], read=fs.readFileSync;
+    const f=t.mock.method(fs,'readFileSync',(file,...args)=>{
+      if (file===path.join(dir,'PROJECT_STATUS.json') || file===path.join(dir,'STATUS_ARCHIVE.md')) {
+        reads.push(path.basename(file));
+        assert.throws(()=>acquireStatusLock(dir),/已有或中断/);
+      }
+      return read(file,...args);
+    });
+    try {
+      const result=await run(dir,mode,{check:async()=>{
+        assert.deepEqual(reads,['PROJECT_STATUS.json','STATUS_ARCHIVE.md']);
+        acquireStatusLock(dir).release(); // metadata checks run outside the reader lock
+        return active;
+      }});
+      assert.deepEqual(result.changed,[]);
+    } finally {f.mock.restore();}
+  }
+});
+
+test('reserve a short cleanup path before any replacement; failure leaves outputs unchanged',async t=>{
+  const dir=outputFixture(t);
+  await run(dir,'apply',{check:fixed('active')});
+  const files = ['PROJECT_STATUS.json','STATUS_ARCHIVE.md'];
+  const read = () => files.map(name=>fs.readFileSync(path.join(dir,name)));
+  const before = read(), fail=t.mock.method(fs,'mkdtempSync',()=>{throw Object.assign(new Error('cleanup path too long'),{code:'ENAMETOOLONG'});});
+  try {
+    await assert.rejects(()=>run(dir,'apply',{check:async()=>assert.fail('scan must not start')}),{code:'ENAMETOOLONG'});
+    assert.deepEqual(read(),before);
+    assert.deepEqual(fs.readdirSync(dir).sort(),[...files,'RAW_DATA'].sort());
+  } finally {fail.mock.restore();}
+  const rename=fs.renameSync; let releases=0;
+  t.mock.method(fs,'renameSync',(from,to)=>{
+    if (path.basename(from)==='.project-status-apply.lock') {
+      assert.ok(Buffer.byteLength(to)<=Buffer.byteLength(from));
+      assert.ok(fs.statSync(path.dirname(to)).isDirectory());
+      assert.ok(!fs.existsSync(to));
+      releases++;
+    }
+    return rename(from,to);
+  });
+  await run(dir,'apply',{check:fixed('archived')});
+  assert.equal(releases,1);
+});
+
+test('lock cleanup failure preserves the original error and leaves recovery data in place',async t=>{
+  const dir=outputFixture(t), lock=path.join(dir,'.project-status-apply.lock');
+  fs.writeFileSync(path.join(dir,'RAW_DATA','demo.yml'),'- malformed\n');
+  const rename=fs.renameSync;
+  t.mock.method(fs,'renameSync',(from,to)=>{
+    if (from===lock) throw new Error('simulated lock cleanup failure');
+    return rename(from,to);
+  });
+  await assert.rejects(()=>run(dir,'apply',{check:fixed('active')}),err=>{
+    assert.match(err.message,/无效项目/);
+    assert.match(err.message,/状态锁未能释放/);
+    assert.match(err.cause.message,/无效项目/);
+    return true;
+  });
+  assert.ok(fs.existsSync(lock));
+  assert.ok(fs.existsSync(path.join(lock,'owner.json')));
+});
+
+test('a successful write is still visible when only lock cleanup fails',async t=>{
+  const dir=outputFixture(t), lock=path.join(dir,'.project-status-apply.lock');
+  const rename=fs.renameSync;
+  t.mock.method(fs,'renameSync',(from,to)=>{
+    if (from===lock) throw new Error('simulated lock cleanup failure');
+    return rename(from,to);
+  });
+  await assert.rejects(()=>run(dir,'apply',{check:fixed('archived')}),/状态锁未能释放/);
+  assert.match(fs.readFileSync(path.join(dir,'PROJECT_STATUS.json'),'utf8'),/"status": "archived"/);
+  assert.ok(fs.existsSync(path.join(lock,'recovery.json')));
 });
