@@ -13,16 +13,22 @@ test('README securely renders the canonical YAML without requiring a status scan
   t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
   fs.mkdirSync(path.join(dir, 'RAW_DATA'));
   fs.writeFileSync(path.join(dir, 'README_RAW.md'), '# List\n{{ PROJECT_STATUS_ARCHIVE }}\n{{ RAW_DATA/test.yml }}\n');
-  const raw = '- name: Project\n  link: owner/repo\n  from: github\n  description: example\n  icon: ""\n';
+  const raw = '- name: Project\n  link: owner/repo\n  from: github\n  description: example $& $$\n  icon: ""\n';
   fs.writeFileSync(path.join(dir, 'RAW_DATA/test.yml'), raw);
   execFileSync(process.execPath, [cli], { cwd: dir });
   assert.match(fs.readFileSync(path.join(dir, 'README.md'), 'utf8'), /\[Project\]\(https:\/\/github\.com\/owner\/repo\)/);
+  assert.ok(fs.readFileSync(path.join(dir, 'README.md'), 'utf8').includes('example $& $$'));
   assert.equal(fs.readFileSync(path.join(dir, 'RAW_DATA/test.yml'), 'utf8'), raw);
 
   fs.writeFileSync(path.join(dir, 'PROJECT_STATUS.json'), JSON.stringify({ version: 2, projects: {} }));
   assert.throws(() => execFileSync(process.execPath, [cli], { cwd: dir, stdio: 'pipe' }));
   fs.unlinkSync(path.join(dir, 'PROJECT_STATUS.json'));
   const before = fs.readFileSync(path.join(dir, 'README.md'), 'utf8');
+  const lock = path.join(dir, '.project-status-apply.lock');
+  fs.mkdirSync(lock);
+  assert.throws(() => execFileSync(process.execPath, [cli], { cwd: dir, stdio: 'pipe' }), /归档更新尚未完成/u);
+  assert.equal(fs.readFileSync(path.join(dir, 'README.md'), 'utf8'), before);
+  fs.rmdirSync(lock);
   fs.writeFileSync(path.join(dir, 'RAW_DATA/test.yml'), 'not-a-sequence: true\n');
   assert.throws(() => execFileSync(process.execPath, [cli], { cwd: dir, stdio: 'pipe' }));
   assert.equal(fs.readFileSync(path.join(dir, 'README.md'), 'utf8'), before);

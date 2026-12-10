@@ -133,3 +133,105 @@ test('preview and check do not write; --apply is non-destructive and idempotent'
   await assert.rejects(()=>run(dir,'apply',opts),/无效项目/);
   assert.equal(fs.readFileSync(path.join(dir,'PROJECT_STATUS.json'),'utf8'),last);
 });
+
+test('inconclusive checks retain the original discontinuation proof after the override is removed',async()=>{
+  const rows=[gh('test')], key=sourceKey(rows[0]);
+  let state=await observe(rows,fixed('active'),old,{overrides:overrides(key,proof)});
+  for (const obs of [{status:'not_found',httpStatus:404},{status:'unknown'}, {...active,projectId:'73'}]) {
+    state=await observe(rows,async()=>obs,state);
+    const r=state.projects[key];
+    assert.equal(r.lastConfirmedArchive,'discontinued');
+    assert.equal(r.projectId,'42');
+    assert.equal(r.evidenceUrl,proof.evidenceUrl);
+    assert.equal(isArchived(r),true);
+    assert.ok(renderArchive(rows,state).includes(proof.evidenceUrl));
+  }
+  assert.equal(state.projects[key].observedProjectId,'73');
+  // A new, positive check of that same ID (without the override) releases the hold.
+  state=await observe(rows,fixed('active'),state);
+  assert.equal(isArchived(state.projects[key]),false);
+  assert.equal(state.projects[key].evidenceUrl,undefined);
+});
+
+test('moved destinations survive unknown/404 and slug reuse as last-verified links; confirmed new data replaces them',async()=>{
+  const rows=[gh('test')], key=sourceKey(rows[0]), original='https://github.com/New/Name';
+  let state=await observe(rows,fixed('moved',{canonicalUrl:original}));
+  for(const obs of [{status:'unknown'}, {status:'not_found',httpStatus:404},
+    {...active,projectId:'71',canonicalUrl:'https://github.com/Wrong/Identity'}]) {
+    state=await observe(rows,async()=>obs,state);
+    assert.equal(state.projects[key].canonicalUrl,original);
+    assert.equal(isArchived(state.projects[key]),false);
+    assert.ok(renderArchive(rows,state).includes('[上次核实的新地址]('+original+')'));
+    assert.doesNotMatch(renderArchive(rows,state),/Wrong\/Identity/);
+  }
+  assert.equal(state.projects[key].reason,'identity_changed');
+  const confirmed=await observe(rows,fixed('archived',{canonicalUrl:original}),state);
+  assert.ok(renderArchive(rows,confirmed).includes('[新地址]('+original+')'));
+  const returned=await observe(rows,fixed('active',{canonicalUrl:'https://github.com/Demo/test'}),state);
+  assert.doesNotMatch(renderArchive(rows,returned),/New\/Name|上次核实/);
+});
+
+function outputFixture(t) {
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'project-apply-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  fs.mkdirSync(path.join(dir,'RAW_DATA'));
+  fs.writeFileSync(path.join(dir,'RAW_DATA','demo.yml'),'- name: Example\n  from: github\n  link: Demo/Example\n');
+  return dir;
+}
+
+test('one apply owns the entire read/audit/write cycle and an interrupted checkout is not silently reused',async t=>{
+  const dir=outputFixture(t), lock=path.join(dir,'.project-status-apply.lock');
+  let release, started;
+  const entered=new Promise(r=>{started=r;});
+  const gate=new Promise(r=>{release=r;});
+  const first=run(dir,'apply',{check:async()=>{started();await gate;return active;}});
+  await entered;
+  try {
+    for (const mode of ['apply','preview','check'])
+      await assert.rejects(()=>run(dir,mode,{check:async()=>assert.fail('no checks')}),/--apply/);
+    assert.ok(fs.existsSync(path.join(lock,'owner.json')));
+  } finally {release(); await first;}
+  assert.ok(!fs.existsSync(lock));
+});
+
+test('second replacement failure rolls back both a new and a previous snapshot then releases the lock', async t=>{
+  for (const previous of [true,false]) {
+    const dir=outputFixture(t), json=path.join(dir,'PROJECT_STATUS.json'), md=path.join(dir,'STATUS_ARCHIVE.md');
+    if (previous) await run(dir,'apply',{check:fixed('active')});
+    const read=p=>fs.existsSync(p) ? fs.readFileSync(p) : null;
+    const originals=[read(json),read(md)];
+    const rename=fs.renameSync;
+    const fault=t.mock.method(fs,'renameSync',(a,b)=>{
+      if (a.endsWith('STATUS_ARCHIVE.md.new') && b===md) throw new Error('simulated second rename failure');
+      return rename(a,b);
+    });
+    try {
+      await assert.rejects(()=>run(dir,'apply',{check:fixed('archived')}),/second rename failure/);
+    } finally {fault.mock.restore();}
+    assert.deepEqual([read(json),read(md)],originals);
+    assert.ok(!fs.existsSync(path.join(dir,'.project-status-apply.lock')));
+    await run(dir,'apply',{check:fixed('archived')});
+  }
+});
+
+test('forced termination preserves old evidence and a recovery manifest, not a publishable preview',async t=>{
+  const dir=outputFixture(t), lock=path.join(dir,'.project-status-apply.lock');
+  const json=path.join(dir,'PROJECT_STATUS.json'), md=path.join(dir,'STATUS_ARCHIVE.md');
+  await run(dir,'apply',{check:fixed('active')});
+  const original=[fs.readFileSync(json),fs.readFileSync(md)];
+  const script=`
+    const fs=require('node:fs'), rename=fs.renameSync;
+    fs.renameSync=(a,b)=>{ rename(a,b); if (a.endsWith('PROJECT_STATUS.json.new')) process.kill(process.pid,'SIGKILL'); };
+    require(${JSON.stringify(require.resolve('../src/archive-projects'))}).run(process.cwd(),'apply',
+      {check: async()=>({source:'github',status:'archived',projectId:'42'})}).catch(()=>process.exitCode=1);
+  `;
+  const child=require('node:child_process').spawnSync(process.execPath,['-e',script],{cwd:dir});
+  assert.ok(child.signal==='SIGKILL' || child.status!==0); // SIGKILL emulation on Windows.
+  const manifest=JSON.parse(fs.readFileSync(path.join(lock,'recovery.json')));
+  assert.deepEqual(manifest,{'PROJECT_STATUS.json':true,'STATUS_ARCHIVE.md':true});
+  await assert.rejects(()=>run(dir,'preview',{check:fixed('active')}),/--apply/);
+  for(const name of Object.keys(manifest)) fs.copyFileSync(path.join(lock,name+'.old'),path.join(dir,name));
+  assert.deepEqual([fs.readFileSync(json),fs.readFileSync(md)],original);
+  fs.rmSync(lock,{recursive:true});
+  assert.deepEqual((await run(dir,'apply',{check:fixed('active')})).changed,[]);
+});

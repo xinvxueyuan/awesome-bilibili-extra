@@ -33,7 +33,7 @@
 | [Bilibili-XMLSubtitle-to-ASS](https://github.com/NaiboWang/Bilibili-XMLSubtitle-to-ASS) | 其他 | github&#95;archived（HTTP 200） |
 | [BiliLottery](https://github.com/cicidoll/BiliLottery) | 其他 | github&#95;archived（HTTP 200） |
 | [bilibiliplayer](https://github.com/MotooriKashin/bilibiliplayer) | 其他 | github&#95;archived（HTTP 200） |
-| [BilibiliUnfollowingListener](https://github.com/cwuom/BilibiliUnfollowingListener) | 其他 | github&#95;archived（HTTP 200） |
+| [BilibiliUnfollowingListener](https://github.com/cwuom/BilibiliUnfollowingListener) | 其他 | [新地址](https://github.com/kano-archive/BilibiliUnfollowingListener)；github&#95;archived（HTTP 200） |
 | [🚀 BilibiliSuitRushBuy](https://github.com/SkyBlue997/BiliThemeRush) | 其他 | github&#95;archived（HTTP 200） |
 | [Bilibili 多功能工具集](https://github.com/naaammme/bilibili-tools) | 其他 | github&#95;archived（HTTP 200） |
 | [bili-follow-cleaner](https://github.com/wuko233/bili-follow-cleaner) | 其他 | github&#95;archived（HTTP 200） |
@@ -45,7 +45,7 @@
 | [ordinaryroad-bilibili-live](https://github.com/OrdinaryRoad-Project/ordinaryroad-bilibili-live) | 开发 | github&#95;archived（HTTP 200） |
 | [bilitool](https://github.com/timerring/bilitool) | 开发 | github&#95;archived（HTTP 200） |
 | [bilibili-catcher](https://github.com/ImMappyJ/bilibili-catcher) | 数据分析 | github&#95;archived（HTTP 200） |
-| [GetBilibiliUserInfo](https://github.com/cwuom/GetBilibiliUserInfo) | 数据分析 | github&#95;archived（HTTP 200） |
+| [GetBilibiliUserInfo](https://github.com/cwuom/GetBilibiliUserInfo) | 数据分析 | [新地址](https://github.com/kano-archive/GetBilibiliUserInfo)；github&#95;archived（HTTP 200） |
 | [BiliBili&#95;Checkin](https://github.com/arcturus-script/bilibili) | 每日任务 | github&#95;archived（HTTP 200） |
 | [fansMedalHelper](https://github.com/XiaoMiku01/fansMedalHelper) | 每日任务 | github&#95;archived（HTTP 200） |
 | [BilibiliDailyUp](https://github.com/Wyatt1026/BilibiliDailyUp) | 每日任务 | github&#95;archived（HTTP 200） |
@@ -82,7 +82,7 @@
 | [BiliNeo](https://github.com/Predidit/BiliNeo) | 第三方客户端 | github&#95;archived（HTTP 200） |
 | [BiliStart.WinUI3](https://github.com/BlameTwo/BiliStart.WinUI3-Preview) | 第三方客户端 | github&#95;archived（HTTP 200） |
 | [bilibili-joybook](https://github.com/PC6live/bilibili-joybook-tampermonkey) | 篡改猴脚本/主站脚本 | github&#95;archived（HTTP 200） |
-| [📺 Bilibili 免登录与高分辨率视频](https://github.com/vruses/bili-api-interceptor) | 篡改猴脚本/全站脚本 | github&#95;archived（HTTP 200） |
+| [📺 Bilibili 免登录与高分辨率视频](https://github.com/vruses/bili-api-interceptor) | 篡改猴脚本/全站脚本 | [新地址](https://github.com/vruses/beefreely)；github&#95;archived（HTTP 200） |
 
 ## 作者已标记弃用（1）
 
@@ -132,7 +132,7 @@
 | [BiliBili-EasyCopy](https://github.com/SynRGB/BiliBili-EasyCopy) | 篡改猴脚本/主站脚本 | [新地址](https://github.com/MehverSynRGB/BiliBili-EasyCopy)；github&#95;permanent&#95;id&#95;redirect（HTTP 200） |
 | [Bilibili🎶音乐姬](https://github.com/Ocyss/bilibili-music) | 篡改猴脚本/主站脚本 | [新地址](https://github.com/Ocyss/wasm-music)；github&#95;permanent&#95;id&#95;redirect（HTTP 200） |
 
-## 未找到公开记录，待复核（29）
+## 未找到公开记录，待复核（28）
 
 | 项目 | 原分类 | 依据 |
 | --- | --- | --- |
@@ -163,5 +163,10 @@
 | [Bilibili 动态批量删除工具](https://github.com/hatanokokosa/bilibili-dynamic-cleaner) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
 | [读弹幕 - B站弹幕语音阅读](https://github.com/zoubenjia/bilibili-danmu-reader) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
 | [bili-senior-newbie-qa](https://github.com/HCLonely/bili-senior-newbie-qa) | 篡改猴脚本/全站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [Bilibili勋章常亮](https://greasyfork.org/zh-CN/scripts/429846) | 篡改猴脚本/直播脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
 | [bilibili&#95;live-assistant](https://github.com/isma123HH/bilibili_live-assistant) | 篡改猴脚本/直播脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
+
+## 暂不能核实（1）
+
+| 项目 | 原分类 | 依据 |
+| --- | --- | --- |
+| [Bilibili勋章常亮](https://greasyfork.org/zh-CN/scripts/429846) | 篡改猴脚本/直播脚本 | network&#95;or&#95;invalid&#95;response |
