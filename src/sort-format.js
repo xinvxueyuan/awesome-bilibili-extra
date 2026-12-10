@@ -1,12 +1,17 @@
 const fs = require('fs');
 const path = require('path');
 const pangu = require('pangu');
-const dayjs = require('dayjs');
 const { parse } = require('yaml');
 const { addIcon } = require('./addIcon');
+const { sourceKey, isArchived } = require('./archive-projects');
 
 const content = fs.readFileSync('README_RAW.md').toString();
-const time = dayjs().format('YYYY-MM-DD HH:mm:ss Z');
+const statusFile = 'PROJECT_STATUS.json';
+const hasStatus = fs.existsSync(statusFile);
+const status = hasStatus ? JSON.parse(fs.readFileSync(statusFile, 'utf8')) : { version: 1, projects: {} };
+if (status.version !== 1 || !status.projects || typeof status.projects !== 'object' || Array.isArray(status.projects)) {
+  throw new Error('无法识别 PROJECT_STATUS.json 格式，停止生成 README');
+}
 
 function addStar(from, link) {
   if (from === 'github') {
@@ -44,16 +49,17 @@ function processTemplate(template) {
       const filePath = path.join(process.cwd(), yamlPath);
       const yamlContent = fs.readFileSync(filePath, 'utf8');
       const data = parse(yamlContent);
-      const generatedContent = generateTable(data);
+      const generatedContent = generateTable(data.filter(row => !isArchived(status.projects[sourceKey(row)])));
 
-      result = result.replace(fullMatch, generatedContent);
+      result = result.replace(fullMatch, () => generatedContent);
     } catch (err) {
-      console.error(`Error processing ${yamlPath}:`, err);
-      result = result.replace(fullMatch, `⚠️ Error loading ${yamlPath}`);
+      throw new Error(`无法渲染 ${yamlPath}，保留现有 README`, { cause: err });
     }
   }
 
-  return result;
+  return result.replace('{{ PROJECT_STATUS_ARCHIVE }}', hasStatus
+    ? '> 已确认归档、停用或迁移的项目与待复核条目见[项目状态与归档](STATUS_ARCHIVE.md)。'
+    : '> 定期复核结果见[最新推荐清单](https://github.com/xinvxueyuan/awesome-bilibili-extra/blob/automation/project-status/README.md)与[项目状态与归档](https://github.com/xinvxueyuan/awesome-bilibili-extra/blob/automation/project-status/STATUS_ARCHIVE.md)。');
 }
 
 function generateMarkdown(name, link, description, icons, stars, lastCommit) {

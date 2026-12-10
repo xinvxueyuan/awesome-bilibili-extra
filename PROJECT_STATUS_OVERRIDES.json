@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "projects": {
+    "github:ez118/bilichrome": {
+      "status": "discontinued",
+      "projectId": "741888174",
+      "evidenceUrl": "https://github.com/EZ118/BiliChrome/blob/dac52610a74f64420db3c372beb18c5de1c97c01/README.md#L1-L2",
+      "reviewedOn": "2026-12-10"
+    },
+    "github:gamyou/bilibili-live-random-send": {
+      "status": "discontinued",
+      "projectId": "529566320",
+      "evidenceUrl": "https://github.com/Gamyou/bilibili-live-random-send/blob/c3c3a3b9ab284fd2dcc244237f7dfe995246379d/README.md#L1",
+      "reviewedOn": "2026-12-10"
+    },
+    "github:lazyscar/bilibili-to-english": {
+      "status": "discontinued",
+      "projectId": "847392614",
+      "evidenceUrl": "https://github.com/LazyScar/BiliBili-To-English/blob/be273557502ae86c587f93033d84c8a2d805a746/README.md#L19",
+      "reviewedOn": "2026-12-10"
+    },
+    "greasyfork:25718": {
+      "status": "discontinued",
+      "projectId": "25718",
+      "evidenceUrl": "https://greasyfork.org/zh-CN/scripts/25718",
+      "reviewedOn": "2026-12-10"
+    }
+  }
+}

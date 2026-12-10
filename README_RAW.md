@@ -3,6 +3,7 @@
 > 收集一些让我们在使用B站时更加方便的浏览器扩展/脚本/程序.
 >
 > 各项目之间使用 Javascript `Array.prototype.sort()`方法进行排序，无其他意义.
+{{ PROJECT_STATUS_ARCHIVE }}
 
 <details>
   <summary><b>图标说明</b></summary>
