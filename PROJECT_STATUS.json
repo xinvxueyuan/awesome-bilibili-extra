@@ -1,0 +1,4709 @@
+{
+  "version": 1,
+  "projects": {
+    "github:0byteme/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "595065789",
+      "canonicalUrl": "https://github.com/0byteme/bilibili"
+    },
+    "github:0xlau/biliplus": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "765008202",
+      "canonicalUrl": "https://github.com/0xlau/biliplus"
+    },
+    "github:10miaomiao/bili-down-out": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "709815510",
+      "canonicalUrl": "https://github.com/10miaomiao/bili-down-out"
+    },
+    "github:10miaomiao/bilimiao2": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "142169120",
+      "canonicalUrl": "https://github.com/10miaomiao/bilimiao2"
+    },
+    "github:114514ns/bilimonitor": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:12345-mcpython/bilibili-console": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "523302439",
+      "canonicalUrl": "https://github.com/12345-mcpython/bilibili-console"
+    },
+    "github:1250422131/bilibilias": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "280332208",
+      "canonicalUrl": "https://github.com/1250422131/bilibilias"
+    },
+    "github:14kay/chrome-bili-ads-remove": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "718198565",
+      "canonicalUrl": "https://github.com/14Kay/chrome-bili-ads-remove"
+    },
+    "github:1dyer/bilibili-comment-crawler": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "955196973",
+      "canonicalUrl": "https://github.com/1dyer/bilibili-comment-crawler"
+    },
+    "github:2951121599/bili-insight": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "648920182",
+      "canonicalUrl": "https://github.com/2951121599/Bili-Insight"
+    },
+    "github:2977094657/bilibilihistoryfetcher": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "868039718",
+      "canonicalUrl": "https://github.com/LifeArchiveProject/HistoryHub"
+    },
+    "github:2977094657/bilihistoryfrontend": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "872477424",
+      "canonicalUrl": "https://github.com/LifeArchiveProject/BiliHistoryFrontend"
+    },
+    "github:3shain/comen": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "167899209",
+      "canonicalUrl": "https://github.com/3Shain/Comen"
+    },
+    "github:4t145/bilive-danmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "495002314",
+      "canonicalUrl": "https://github.com/4t145/bilive-danmaku"
+    },
+    "github:79w/bilibili-bullet": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "484935427",
+      "canonicalUrl": "https://github.com/79W/bilibili-bullet"
+    },
+    "github:7hello80/bilibili_privatemessage_bot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1051945248",
+      "canonicalUrl": "https://github.com/7Hello80/Bilibili_PrivateMessage_Bot"
+    },
+    "github:96bearli/biliup_record": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "473302798",
+      "canonicalUrl": "https://github.com/96bearli/biliup_record"
+    },
+    "github:a-kirami/nonebot-plugin-bilicover": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "486141924",
+      "canonicalUrl": "https://github.com/A-kirami/nonebot-plugin-bilicover"
+    },
+    "github:aaa1115910/bv": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "571702700",
+      "canonicalUrl": "https://github.com/aaa1115910/bv"
+    },
+    "github:abitginger/bilimit": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "889858655",
+      "canonicalUrl": "https://github.com/ABitGinger/Bilimit"
+    },
+    "github:acgnhiki/blrec": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "395188794",
+      "canonicalUrl": "https://github.com/acgnhiki/blrec"
+    },
+    "github:adjazzzz/blspam": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "728179718",
+      "canonicalUrl": "https://github.com/ADJazzzz/BLSPAM"
+    },
+    "github:advmaple/bilibili-subtitle-download-plugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "384220518",
+      "canonicalUrl": "https://github.com/AdvMaple/bilibili-subtitle-download-plugin"
+    },
+    "github:agnes4m/nonebot_plugin_bilifan": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "626124969",
+      "canonicalUrl": "https://github.com/Agnes4m/nonebot_plugin_bilifan"
+    },
+    "github:ahaduoduoduo/bilibili-youtube-danmaku": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:ahcorn/bilibili-auto-quality": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "747994174",
+      "canonicalUrl": "https://github.com/AHCorn/Bilibili-Auto-Quality"
+    },
+    "github:ahcorn/bilibili-batch-unsubscribe": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "751944961",
+      "canonicalUrl": "https://github.com/AHCorn/Bilibili-Batch-Unsubscribe"
+    },
+    "github:ahcorn/bilibili-favlist-export": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "758704597",
+      "canonicalUrl": "https://github.com/AHCorn/Bilibili-Favlist-Export"
+    },
+    "github:airingursb/bilibili-user": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "54530894",
+      "canonicalUrl": "https://github.com/airingursb/bilibili-user"
+    },
+    "github:akegarasu/blivedm-go": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "449689075",
+      "canonicalUrl": "https://github.com/Akegarasu/blivedm-go"
+    },
+    "github:ame-yu/u2bili": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "372747491",
+      "canonicalUrl": "https://github.com/OtaDou/ytb-dl-bilibili-playwright-uploader"
+    },
+    "github:amorter/biliticker_gt": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "812335341",
+      "canonicalUrl": "https://github.com/Amorter/biliTicker_gt"
+    },
+    "github:amtoaer/bili-sync": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "721265363",
+      "canonicalUrl": "https://github.com/amtoaer/bili-sync"
+    },
+    "github:andywang425/blth": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "270698822",
+      "canonicalUrl": "https://github.com/andywang425/BLTH"
+    },
+    "github:antio2/bili-timer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "542084487",
+      "canonicalUrl": "https://github.com/AntiO2/Bili-Timer"
+    },
+    "github:aqiux17/bilibili_mcp_stdio": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1039872651",
+      "canonicalUrl": "https://github.com/VenusLuna/bilibili_MCP_Stdio"
+    },
+    "github:arcturus-script/bilibili": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "420154244",
+      "canonicalUrl": "https://github.com/arcturus-script/bilibili"
+    },
+    "github:arisuakip/bilivediosnap": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "509511026",
+      "canonicalUrl": "https://github.com/Arisuakip/bilivedioSnap"
+    },
+    "github:arturia169/astrbot_plugin_bilibili-full-featured": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1141888483",
+      "canonicalUrl": "https://github.com/Arturia169/astrbot_plugin_Bilibili-Full-Featured"
+    },
+    "github:as042971/bili-auto-note": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "472039401",
+      "canonicalUrl": "https://github.com/AS042971/bili-auto-note"
+    },
+    "github:asachiri/ddrecorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "325958119",
+      "canonicalUrl": "https://github.com/AsaChiri/DDRecorder"
+    },
+    "github:ashaowena/bilibili-monitoring-system-server": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "336747298",
+      "canonicalUrl": "https://github.com/ashaowena/Bilibili-monitoring-system-server"
+    },
+    "github:assassinliujie/youtube2bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "835472360",
+      "canonicalUrl": "https://github.com/assassinliujie/youtube2bilibili"
+    },
+    "github:astwy/nonebot_plugin_bilibili_viode": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:azusemst/discord-bilibili-embed": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "603782822",
+      "canonicalUrl": "https://github.com/azusemst/discord-bilibili-embed"
+    },
+    "github:banqijane/bilibili_danmuji": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "263034785",
+      "canonicalUrl": "https://github.com/BanqiJane/Bilibili_Danmuji"
+    },
+    "github:banqijane/bililivechat": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "288127578",
+      "canonicalUrl": "https://github.com/BanqiJane/BiliLiveChat"
+    },
+    "github:bbdolt/bilibili_fetcher": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "889064091",
+      "canonicalUrl": "https://github.com/Bbdolt/Bilibili_fetcher"
+    },
+    "github:beats0/bilibili-live-stream": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "619172576",
+      "canonicalUrl": "https://github.com/Beats0/bilibili-live-stream"
+    },
+    "github:beats0/bilive-danmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "269582197",
+      "canonicalUrl": "https://github.com/Beats0/bilive-danmaku"
+    },
+    "github:beiyanyunyi/bilibili_subscriber": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "588085440",
+      "canonicalUrl": "https://github.com/BeiyanYunyi/bilibili_subscriber"
+    },
+    "github:bernankez/bilibilifans": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530954710",
+      "canonicalUrl": "https://github.com/Bernankez/BilibiliFans"
+    },
+    "github:bestbcz/biliurl": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "943936164",
+      "canonicalUrl": "https://github.com/BestBcz/BiliURL"
+    },
+    "github:bewlybewly/bewlybewly": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "473632745",
+      "canonicalUrl": "https://github.com/BewlyBewly/BewlyBewly"
+    },
+    "github:bili-vd-bak/biliroaming-ts-server-vercel": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "560656015",
+      "canonicalUrl": "https://github.com/bili-vd-bak/biliroaming-ts-server-vercel"
+    },
+    "github:bilibili-helper/bilibili-helper-o": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "24008250",
+      "canonicalUrl": "https://github.com/bilibili-helper/bilibili-helper-o"
+    },
+    "github:bilibiliapi/bilibiliapi": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "639876279",
+      "canonicalUrl": "https://github.com/BiliBiliApi/BiliBiliApi"
+    },
+    "github:bilibilivideodownload/bilibilivideodownload": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "107751939",
+      "canonicalUrl": "https://github.com/BilibiliVideoDownload/BilibiliVideoDownload"
+    },
+    "github:bilibini/bilidata": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "983318962",
+      "canonicalUrl": "https://github.com/bilibini/biliData"
+    },
+    "github:bililive-go/bililive-go": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "118905883",
+      "canonicalUrl": "https://github.com/bililive-go/bililive-go"
+    },
+    "github:bililiverecorder/bililiverecorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "124875686",
+      "canonicalUrl": "https://github.com/BililiveRecorder/BililiveRecorder"
+    },
+    "github:bililiverecorder/bililiverecorder-webui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "477890588",
+      "canonicalUrl": "https://github.com/BililiveRecorder/BililiveRecorder-WebUI"
+    },
+    "github:biliroamingx/biliroamingx": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "658242876",
+      "canonicalUrl": "https://github.com/BiliRoamingX/BiliRoamingX"
+    },
+    "github:biliticket/bili_ticket_rush": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "943362470",
+      "canonicalUrl": "https://github.com/Violiate/bili_ticket_rush"
+    },
+    "github:biliuniverse/universe": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "539749676",
+      "canonicalUrl": "https://github.com/Biliverse/Universe"
+    },
+    "github:biliup/biliup": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "116561419",
+      "canonicalUrl": "https://github.com/biliup/biliup"
+    },
+    "github:biliup/biliup-app": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "192654884",
+      "canonicalUrl": "https://github.com/biliup/biliup-app"
+    },
+    "github:biliup/biliup-rs": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "437055168",
+      "canonicalUrl": "https://github.com/biliup/biliup-rs"
+    },
+    "github:bilive/bilive_client": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "63914368",
+      "canonicalUrl": "https://github.com/bilive/bilive_client"
+    },
+    "github:bingzi-233/bilibilivideo": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1047772772",
+      "canonicalUrl": "https://github.com/YsGqHY/BilibiliVideo"
+    },
+    "github:blametwo/bilistart": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "552842539",
+      "canonicalUrl": "https://github.com/BlameTwo/BiliStart"
+    },
+    "github:blametwo/bilistart.winui3-preview": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "718220521",
+      "canonicalUrl": "https://github.com/BlameTwo/BiliStart.WinUI3-Preview"
+    },
+    "github:bluecitizens/bilibili-app-cache-converter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "542900607",
+      "canonicalUrl": "https://github.com/BlueCitizens/bilibili-app-cache-converter"
+    },
+    "github:blueskyxn/bili-to-youtube": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "712769045",
+      "canonicalUrl": "https://github.com/BlueSkyXN/Bili-to-Youtube"
+    },
+    "github:boxie123/bilibili_getreceivedgiftstream": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "486912754",
+      "canonicalUrl": "https://github.com/boxie123/Bilibili_GetReceivedGiftStream"
+    },
+    "github:btjawa/bilitools": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "722835690",
+      "canonicalUrl": "https://github.com/btjawa/BiliTools"
+    },
+    "github:c-basalt/bilibili-live-seeker-script": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "563961911",
+      "canonicalUrl": "https://github.com/c-basalt/bilibili-live-seeker-script"
+    },
+    "github:cangkongman/crawling-bilibili-personal-collect": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "368713410",
+      "canonicalUrl": "https://github.com/cangkongman/crawling-bilibili-personal-collect"
+    },
+    "github:cansiny0320/bilibili-block-plus": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "518920072",
+      "canonicalUrl": "https://github.com/Cansiny0320/bilibili-block-plus"
+    },
+    "github:cap153/bili-sync-yt-dlp": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "846007093",
+      "canonicalUrl": "https://github.com/cap153/bili-sync-yt-dlp"
+    },
+    "github:catanda/bilibilibot-1": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "497480579",
+      "canonicalUrl": "https://github.com/catandA/BilibiliBOT-1"
+    },
+    "github:catlair/bilioutils": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "789593325",
+      "canonicalUrl": "https://github.com/catlair/BiliOutils"
+    },
+    "github:ccmuyuu/bilibili-emotes": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "528301917",
+      "canonicalUrl": "https://github.com/ccmuyuu/bilibili-emotes"
+    },
+    "github:cctyl/bilirecommbehaviorcorrection": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "656427309",
+      "canonicalUrl": "https://github.com/cctyl/BiliRecommBehaviorCorrection"
+    },
+    "github:chaceqc/bilibili_live_stream_code": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "930117941",
+      "canonicalUrl": "https://github.com/ChaceQC/bilibili_live_stream_code"
+    },
+    "github:champkeh/blive-ws": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "512179319",
+      "canonicalUrl": "https://github.com/champkeh/blive-ws"
+    },
+    "github:chandou-code/bilibili-live-record": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "770902352",
+      "canonicalUrl": "https://github.com/chandou-code/Bilibili-Live-Record"
+    },
+    "github:chen310/bilibilipotplayer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "604630711",
+      "canonicalUrl": "https://github.com/chen310/BilibiliPotPlayer"
+    },
+    "github:chen310/plugin.video.bili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "679697276",
+      "canonicalUrl": "https://github.com/chen310/plugin.video.bili"
+    },
+    "github:chenty2333/bilibili-speed-controller": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1021633326",
+      "canonicalUrl": "https://github.com/chenty2333/bilibili-speed-controller"
+    },
+    "github:chenxi-eumenides/bilibili_live_tool": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1006449983",
+      "canonicalUrl": "https://github.com/chenxi-Eumenides/bilibili_live_tool"
+    },
+    "github:chitosai/bili-guessyoulike": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "122587219",
+      "canonicalUrl": "https://github.com/chitosai/bili-guessYouLike"
+    },
+    "github:chitosai/bilimini": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "84894295",
+      "canonicalUrl": "https://github.com/chitosai/bilimini"
+    },
+    "github:chkzl/ddtv": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "207967312",
+      "canonicalUrl": "https://github.com/CHKZL/DDTV"
+    },
+    "github:chocotan/bili-recorder": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "360786478",
+      "canonicalUrl": "https://github.com/chocotan/bili-recorder"
+    },
+    "github:chosenx-gpu/bili-recommend": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:chuiba/bilibilitask_3": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "363761665",
+      "canonicalUrl": "https://github.com/chuiba/BilibiliTask_3"
+    },
+    "github:chunxiao01/vue3-vant4-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "490629257",
+      "canonicalUrl": "https://github.com/chunxiao01/vue3-vant4-bilibili"
+    },
+    "github:cicidoll/bililottery": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "499461162",
+      "canonicalUrl": "https://github.com/cicidoll/BiliLottery"
+    },
+    "github:ciiim/bilibililivenotifier_wpf": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "469387597",
+      "canonicalUrl": "https://github.com/ciiim/BilibiliLiveNotifier_WPF"
+    },
+    "github:circle-hotaru/bilibili-comment2png": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "276680480",
+      "canonicalUrl": "https://github.com/circle-hotaru/bilibili-comment2png"
+    },
+    "github:clionertr/bilibili-video-high-quality-video-mark": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "928241902",
+      "canonicalUrl": "https://github.com/clionertr/bilibili-video-High-quality-video-mark"
+    },
+    "github:clostou/bilili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "472685077",
+      "canonicalUrl": "https://github.com/clostou/Bilili"
+    },
+    "github:cn-guoxiaoyao/bilibili_export": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "981184000",
+      "canonicalUrl": "https://github.com/CN-GuoXiaoYao/BiliBili_Export"
+    },
+    "github:cndiandian/bilibili-focus": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "776038865",
+      "canonicalUrl": "https://github.com/cndiandian/bilibili-focus"
+    },
+    "github:cnscj/bilibili-notification": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "473010431",
+      "canonicalUrl": "https://github.com/cnscj/Bilibili-Notification"
+    },
+    "github:cnxiaozhiy/bilibili-live-recorder": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "967421964",
+      "canonicalUrl": "https://github.com/CNXiaozhiy/bilibili-live-recorder"
+    },
+    "github:coloryr/botbilibili": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "359422060",
+      "canonicalUrl": "https://github.com/Coloryr/BotBiliBili"
+    },
+    "github:colter23/bilibili-dynamic-mirai-plugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "347559135",
+      "canonicalUrl": "https://github.com/Colter23/bilibili-dynamic-mirai-plugin"
+    },
+    "github:conghu/dd_monitor-android-kotlin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "350926700",
+      "canonicalUrl": "https://github.com/congHu/DD_Monitor-android-kotlin"
+    },
+    "github:copyliu/bililive_dm": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "23516183",
+      "canonicalUrl": "https://github.com/copyliu/bililive_dm"
+    },
+    "github:cotaku/bibi-release": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "675104841",
+      "canonicalUrl": "https://github.com/cotaku/Bibi-Release"
+    },
+    "github:crnkv/bilibili-favorites-fix-cerenkov-mod": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "769421375",
+      "canonicalUrl": "https://github.com/crnkv/bilibili-favorites-fix-cerenkov-mod"
+    },
+    "github:cssxsh/bilibili-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "307297394",
+      "canonicalUrl": "https://github.com/cssxsh/bilibili-helper"
+    },
+    "github:cutereimu/bilibili": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:cwuom/bilibiliunfollowinglistener": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "636560472",
+      "canonicalUrl": "https://github.com/kano-archive/BilibiliUnfollowingListener"
+    },
+    "github:cwuom/getbilibiliuserinfo": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "639959121",
+      "canonicalUrl": "https://github.com/kano-archive/GetBilibiliUserInfo"
+    },
+    "github:cyio/audio-only-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "482424180",
+      "canonicalUrl": "https://github.com/cyio/audio-only-bilibili"
+    },
+    "github:czjam/bili_realtime_data": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "521320562",
+      "canonicalUrl": "https://github.com/CzJam/Bili_Realtime_Data"
+    },
+    "github:dai-hongtao/bili-insights": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1101438485",
+      "canonicalUrl": "https://github.com/dai-hongtao/Bili-Insights"
+    },
+    "github:dangks/bilibili_checkin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "917140676",
+      "canonicalUrl": "https://github.com/dangks/bilibili_checkin"
+    },
+    "github:dangxingyu/bilibili_ad_jumper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "986538223",
+      "canonicalUrl": "https://github.com/dangxingyu/bilibili_ad_jumper"
+    },
+    "github:darock-studio/darock-bili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "660956645",
+      "canonicalUrl": "https://github.com/Darock-Studio/Darock-Bili"
+    },
+    "github:darrenice/bilibili-recording-go": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "325262200",
+      "canonicalUrl": "https://github.com/DarrenIce/bilibili-recording-go"
+    },
+    "github:david082321/biliroaming-php-server": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "330618525",
+      "canonicalUrl": "https://github.com/david082321/BiliRoaming-PHP-Server"
+    },
+    "github:dawnnnnnn/bilibili-live-tools": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "115218789",
+      "canonicalUrl": "https://github.com/Dawnnnnnn/bilibili-live-tools"
+    },
+    "github:dd-center/bilibili-dd-monitor": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "318476502",
+      "canonicalUrl": "https://github.com/dd-center/bilibili-dd-monitor"
+    },
+    "github:ddiu8081/bilicli": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "532317219",
+      "canonicalUrl": "https://github.com/ddiu8081/bilicli"
+    },
+    "github:detteee/bilistream": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "865754714",
+      "canonicalUrl": "https://github.com/Detteee/bilistream"
+    },
+    "github:df7x/bilibilivideomerge": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "700187023",
+      "canonicalUrl": "https://github.com/df7x/BiliBiliVideoMerge"
+    },
+    "github:difyz9/ytb2bili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1096151262",
+      "canonicalUrl": "https://github.com/difyz9/ytb2bili"
+    },
+    "github:discreater/bilibili-live-danmaku-vscode": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "261528167",
+      "canonicalUrl": "https://github.com/Discreater/Bilibili-Live-Danmaku-vscode"
+    },
+    "github:drearyice/bilimusic": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1101962899",
+      "canonicalUrl": "https://github.com/nazroko/BiliMusic"
+    },
+    "github:drelf2018/vue-bili-danmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "562109172",
+      "canonicalUrl": "https://github.com/Drelf2018/vue-bili-danmaku"
+    },
+    "github:duckburnincense/decode_bilibili_uwp_download_video": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "477572995",
+      "canonicalUrl": "https://github.com/DuckBurnIncense/decode_bilibili_uwp_download_video"
+    },
+    "github:duzhaokun123/bilibilihd2": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "356869020",
+      "canonicalUrl": "https://github.com/duzhaokun123/BilibiliHD2"
+    },
+    "github:dxx/react-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "166738946",
+      "canonicalUrl": "https://github.com/dxx/react-bilibili"
+    },
+    "github:dzxmxd/bilibili_master": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "367018049",
+      "canonicalUrl": "https://github.com/dzxmxd/bilibili_master"
+    },
+    "github:eeelester/bilibili-fullscreen-sc": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "730549784",
+      "canonicalUrl": "https://github.com/eeelester/bilibili-fullscreen-sc"
+    },
+    "github:eric2788/bilibili-vup-stream-enhancer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "317006033",
+      "canonicalUrl": "https://github.com/eric2788/bilibili-vup-stream-enhancer"
+    },
+    "github:eric2788/biligo-live-ws": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "431940223",
+      "canonicalUrl": "https://github.com/eric2788/biligo-live-ws"
+    },
+    "github:eric2788/bilirec": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1125370723",
+      "canonicalUrl": "https://github.com/bilirec/bilirec"
+    },
+    "github:eric2788/vup_monitors": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "429285905",
+      "canonicalUrl": "https://github.com/eric2788/vup_monitors"
+    },
+    "github:etnatker/koishi-plugin-bili-link-previewer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1123002605",
+      "canonicalUrl": "https://github.com/etnAtker/koishi-plugin-bili-link-previewer"
+    },
+    "github:eugenexxxie/bilibilinarrowlayout": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1122767010",
+      "canonicalUrl": "https://github.com/EugeneXXXie/BilibiliNarrowLayout"
+    },
+    "github:executor-cheng/bililivenotification": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "417923390",
+      "canonicalUrl": "https://github.com/Executor-Cheng/BililiveNotification"
+    },
+    "github:ez118/bilichrome": {
+      "status": "discontinued",
+      "reason": "maintainer_notice",
+      "httpStatus": 200,
+      "projectId": "741888174",
+      "canonicalUrl": "https://github.com/EZ118/BiliChrome",
+      "evidenceUrl": "https://github.com/EZ118/BiliChrome/blob/dac52610a74f64420db3c372beb18c5de1c97c01/README.md#L1-L2"
+    },
+    "github:ez118/bilichromeplugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "936086604",
+      "canonicalUrl": "https://github.com/EZ118/BiliChromePlugin"
+    },
+    "github:fan3838abd/bilibiliaisummary": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:fanghean/bilibili-dynamic-wordcloud": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1024417040",
+      "canonicalUrl": "https://github.com/FangHean/bilibili-dynamic-wordcloud"
+    },
+    "github:fatpandac/raycast-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "649268936",
+      "canonicalUrl": "https://github.com/Fatpandac/Raycast-Bilibili"
+    },
+    "github:feiniao233/bilibili-live-dm-qq-bot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "639229826",
+      "canonicalUrl": "https://github.com/feiniao233/bilibili-live-dm-qq-bot"
+    },
+    "github:fept-2024/bilibili-preference-plugin": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1038896485",
+      "canonicalUrl": "https://github.com/bos024/Bilibili-Preference-Plugin"
+    },
+    "github:festoney8/bilibili-cleaner": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "716834298",
+      "canonicalUrl": "https://github.com/festoney8/bilibili-cleaner"
+    },
+    "github:fhchen0420/bili_live_shield_words": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "372866941",
+      "canonicalUrl": "https://github.com/FHChen0420/bili_live_shield_words"
+    },
+    "github:filwsx/bilibili-live": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "409266848",
+      "canonicalUrl": "https://github.com/filwsx/Bilibili-live"
+    },
+    "github:findmio/bilibili-game-signin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "977079087",
+      "canonicalUrl": "https://github.com/findmio/bilibili-game-signin"
+    },
+    "github:fireworks99/bilibilinoteexport": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "454605305",
+      "canonicalUrl": "https://github.com/fireworks99/bilibiliNoteExport"
+    },
+    "github:fishze/go-bili-chat": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "580116038",
+      "canonicalUrl": "https://github.com/FishZe/go-bili-chat"
+    },
+    "github:flamego-examples/bilibili-lottery": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "603756262",
+      "canonicalUrl": "https://github.com/flamego-examples/bilibili-lottery"
+    },
+    "github:flanchanxwo/shiro-analysis-bilibili-plugin": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "1111183370",
+      "canonicalUrl": "https://github.com/FlanChanXwO/shiro-analysis-bilibili-plugin"
+    },
+    "github:flanker/bilibili-dark-mode": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "512400532",
+      "canonicalUrl": "https://github.com/flanker/bilibili-dark-mode"
+    },
+    "github:florencezh/bilibiliaudiodownloader-rebuild": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "588887661",
+      "canonicalUrl": "https://github.com/FlorenceZh/BilibiliAudioDownloader-rebuild"
+    },
+    "github:foamzou/bilibili-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "415567288",
+      "canonicalUrl": "https://github.com/foamzou/bilibili-downloader"
+    },
+    "github:freedom-introvert/bilisendcommantifraud": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "620052036",
+      "canonicalUrl": "https://github.com/freedom-introvert/biliSendCommAntifraud"
+    },
+    "github:frewen/bilispeech2text": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "941772635",
+      "canonicalUrl": "https://github.com/Frewen/BiliSpeech2Text"
+    },
+    "github:freysu/bilibililearningtoolcli": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "507319702",
+      "canonicalUrl": "https://github.com/freysu/bilibiliLearningToolCLI"
+    },
+    "github:fros1er/bilibili-subtitle-to-text": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530956891",
+      "canonicalUrl": "https://github.com/Fros1er/bilibili-subtitle-to-text"
+    },
+    "github:fssdyql/bili-lx": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:fython/userscript-enhance-bilibili-player": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "247210938",
+      "canonicalUrl": "https://github.com/fython/userscript-enhance-bilibili-player"
+    },
+    "github:gamekingv/bilibili-oversea-search": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "330664629",
+      "canonicalUrl": "https://github.com/gamekingv/bilibili-oversea-search"
+    },
+    "github:gamernotitle/bililive-utility": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "984164476",
+      "canonicalUrl": "https://github.com/GamerNoTitle/BiliLive-Utility"
+    },
+    "github:gamyou/bilibili-live-random-send": {
+      "status": "discontinued",
+      "reason": "maintainer_notice",
+      "httpStatus": 200,
+      "projectId": "529566320",
+      "canonicalUrl": "https://github.com/Gamyou/bilibili-live-random-send",
+      "evidenceUrl": "https://github.com/Gamyou/bilibili-live-random-send/blob/c3c3a3b9ab284fd2dcc244237f7dfe995246379d/README.md#L1"
+    },
+    "github:gaogaotiantian/biliscope": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "610613544",
+      "canonicalUrl": "https://github.com/gaogaotiantian/biliscope"
+    },
+    "github:gaoxiaoduan/youtubetobilibilihelp": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "627821942",
+      "canonicalUrl": "https://github.com/gaoxiaoduan/YoutubeToBilibiliHelp"
+    },
+    "github:geyuanwuqi/bilipy_bot": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "931006118",
+      "canonicalUrl": "https://github.com/GEYUANwuqi/ButterBot"
+    },
+    "github:ghauster/bilibilicommentscraper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "625789599",
+      "canonicalUrl": "https://github.com/Ghauster/BilibiliCommentScraper"
+    },
+    "github:ghauster/biliuserinfo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "625790950",
+      "canonicalUrl": "https://github.com/Ghauster/BiliUserInfo"
+    },
+    "github:ghauster/bilivideoinfo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "632303198",
+      "canonicalUrl": "https://github.com/Ghauster/Bilivideoinfo"
+    },
+    "github:gingmzmzx/tubetobili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "557848870",
+      "canonicalUrl": "https://github.com/Gingmzmzx/TubeToBili"
+    },
+    "github:gitofleonardo/bilibilifork": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "480772300",
+      "canonicalUrl": "https://github.com/gitofleonardo/BilibiliFork"
+    },
+    "github:givemefivw/bilibilitranscoding": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "493286398",
+      "canonicalUrl": "https://github.com/givemefivw/BilibiliTranscoding"
+    },
+    "github:gliese129/bililive-uploader": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "415335105",
+      "canonicalUrl": "https://github.com/Gliese129/bililive-uploader"
+    },
+    "github:go-olive/olive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "481226653",
+      "canonicalUrl": "https://github.com/go-olive/olive"
+    },
+    "github:goldreneggs/bilibili-live-message": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "498674788",
+      "canonicalUrl": "https://github.com/GoldrenEggs/Bilibili-Live-Message"
+    },
+    "github:goldreneggs/biliveir": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "581438585",
+      "canonicalUrl": "https://github.com/GoldrenEggs/BiLiveir"
+    },
+    "github:gongt/bilibili-ff-script": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "658126251",
+      "canonicalUrl": "https://github.com/GongT/bilibili-ff-script"
+    },
+    "github:googidaddy/bili-trash-bin": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "450110327",
+      "canonicalUrl": "https://github.com/googidaddy/bili-trash-bin"
+    },
+    "github:googidaddy/bili_upload_tool": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "349909726",
+      "canonicalUrl": "https://github.com/googidaddy/bili_upload_tool"
+    },
+    "github:grtsinry43/bili-liveluckdraw": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "908215963",
+      "canonicalUrl": "https://github.com/grtsinry43/Bili-LiveLuckDraw"
+    },
+    "github:guozhigq/pilipala": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "629282922",
+      "canonicalUrl": "https://github.com/guozhigq/pilipala"
+    },
+    "github:gweesin/bilicon": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "984785555",
+      "canonicalUrl": "https://github.com/gweesin/bilicon"
+    },
+    "github:gxr404/bilibilivideodownloadfork": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "687054362",
+      "canonicalUrl": "https://github.com/gxr404/BilibiliVideoDownloadFork"
+    },
+    "github:hakadao/bilibili-simple-home": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "226790507",
+      "canonicalUrl": "https://github.com/hakadao/bilibili-simple-home"
+    },
+    "github:hans362/bilibili-bangumi-js": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "337704566",
+      "canonicalUrl": "https://github.com/hans362/Bilibili-Bangumi-JS"
+    },
+    "github:hanydd/bilibilisponsorblock": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "744617272",
+      "canonicalUrl": "https://github.com/hanydd/BilibiliSponsorBlock"
+    },
+    "github:haofan-fy/bilibili-tops-api": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "999913384",
+      "canonicalUrl": "https://github.com/HaoFan-Fy/bilibili-tops-API"
+    },
+    "github:harlan-h/bilidownloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "533749101",
+      "canonicalUrl": "https://github.com/Harlan-H/BiliDownloader"
+    },
+    "github:haruhiyunona/bilivido-for-typecho": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "449542109",
+      "canonicalUrl": "https://github.com/HaruhiYunona/BiliVido-For-Typecho"
+    },
+    "github:harukakinen/youtubetobilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "333871816",
+      "canonicalUrl": "https://github.com/HarukaKinen/YoutubeToBilibili"
+    },
+    "github:hatanokokosa/bilibili-dynamic-cleaner": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:hclonely/bili-senior-newbie-qa": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:hclonely/hexo-bilibili-bangumi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "239132562",
+      "canonicalUrl": "https://github.com/HCLonely/hexo-bilibili-bangumi"
+    },
+    "github:hd80606b/bilibili_private_msg": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "499184530",
+      "canonicalUrl": "https://github.com/hd80606b/BiliBili_Private_Msg"
+    },
+    "github:hdtls/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "233762559",
+      "canonicalUrl": "https://github.com/hdtls/bilibili"
+    },
+    "github:hengxin666/bilibili_danmu_crawling": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "500305497",
+      "canonicalUrl": "https://github.com/HengXin666/BiLiBiLi_DanMu_Crawling"
+    },
+    "github:hexie2108/bilibili_dynamic_lottery": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "271736261",
+      "canonicalUrl": "https://github.com/hexie2108/bilibili_dynamic_lottery"
+    },
+    "github:heymannice/bili-cured-my-neck-pain": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1111134561",
+      "canonicalUrl": "https://github.com/heyManNice/bili-cured-my-neck-pain"
+    },
+    "github:hfrost0/bilix": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "477239779",
+      "canonicalUrl": "https://github.com/HFrost0/bilix"
+    },
+    "github:hhsomehand/biliwallpaper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "888264407",
+      "canonicalUrl": "https://github.com/HHsomeHand/BiliWallpaper"
+    },
+    "github:hina-chat/astrbot_plugin_bilibili_adapter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1074551357",
+      "canonicalUrl": "https://github.com/Hina-Chat/astrbot_plugin_bilibili_adapter"
+    },
+    "github:hmbsbige/bilibililiverecorddownloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "287742000",
+      "canonicalUrl": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader"
+    },
+    "github:hsiangnianian/olivabililive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "576894110",
+      "canonicalUrl": "https://github.com/HsiangNianian/OlivaBiliLive"
+    },
+    "github:hsury/bilibili-toolkit": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "137014907",
+      "canonicalUrl": "https://github.com/Hsury/Bilibili-Toolkit"
+    },
+    "github:huanli233/biliclient": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "805831926",
+      "canonicalUrl": "https://github.com/huanli233/BiliClient"
+    },
+    "github:huxiaoroar/ts3audiobot-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1063905571",
+      "canonicalUrl": "https://github.com/HuxiaoRoar/TS3AudioBot-bilibili"
+    },
+    "github:hydrotho/bilibili_livestream_reminder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "716659143",
+      "canonicalUrl": "https://github.com/hydrotho/BiliBili_Livestream_Reminder"
+    },
+    "github:hyper-beast/bilitv": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1127550628",
+      "canonicalUrl": "https://github.com/Hyper-Beast/BiliTV"
+    },
+    "github:hzhilong/bilibili-backup": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "868428434",
+      "canonicalUrl": "https://github.com/hzhilong/bilibili-backup"
+    },
+    "github:iceriny/bilivideoinfo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "720828388",
+      "canonicalUrl": "https://github.com/iceriny/BiliVideoInfo"
+    },
+    "github:iconquestion/bilibili-js": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "458207266",
+      "canonicalUrl": "https://github.com/iconquestion/bilibili-js"
+    },
+    "github:icyux/bili-auth": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "387162097",
+      "canonicalUrl": "https://github.com/icyux/bili-auth"
+    },
+    "github:ignatiusgl/bilibilivideodownload": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "416967572",
+      "canonicalUrl": "https://github.com/IgnatiusGL/BiliBiliVideoDownload"
+    },
+    "github:ikaros-521/bilibili_draw": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "327236188",
+      "canonicalUrl": "https://github.com/Ikaros-521/bilibili_draw"
+    },
+    "github:ikaros-521/bilibili_gift_screenshot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "758063355",
+      "canonicalUrl": "https://github.com/Ikaros-521/bilibili_gift_screenshot"
+    },
+    "github:ikaros-521/nonebot_plugin_searchbiliinfo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "556540621",
+      "canonicalUrl": "https://github.com/Ikaros-521/nonebot_plugin_searchBiliInfo"
+    },
+    "github:ikexing-cn/bilibili-live-stream": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "490912823",
+      "canonicalUrl": "https://github.com/ikexing-cn/bilibili-live-stream"
+    },
+    "github:immappyj/bilibili-catcher": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "623463992",
+      "canonicalUrl": "https://github.com/ImMappyJ/bilibili-catcher"
+    },
+    "github:imzusheng/bilibili-download": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "473525314",
+      "canonicalUrl": "https://github.com/imzusheng/bilibili-download"
+    },
+    "github:indiekky/bilibili-subtitle": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "641824490",
+      "canonicalUrl": "https://github.com/IndieKKY/bilibili-subtitle"
+    },
+    "github:initsnow/bilibili-comment-cleaning": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "837653214",
+      "canonicalUrl": "https://github.com/Initsnow/bilibili-comment-cleaning"
+    },
+    "github:injahow/bilibili-parse": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "167122286",
+      "canonicalUrl": "https://github.com/injahow/bilibili-parse"
+    },
+    "github:injectrl/biliclonline": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "341643561",
+      "canonicalUrl": "https://github.com/InJeCTrL/BiliCLOnline"
+    },
+    "github:insiinc/youtube2bili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "625778490",
+      "canonicalUrl": "https://github.com/INSIinc/Youtube2Bili"
+    },
+    "github:insorker/bilibili-minus-minus": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530657568",
+      "canonicalUrl": "https://github.com/insorker/Bilibili-Minus-Minus"
+    },
+    "github:isma123hh/bilibili_live-assistant": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:itkelis/mpv-play-bilibili-comments": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "528761929",
+      "canonicalUrl": "https://github.com/itKelis/MPV-Play-BiliBili-Comments"
+    },
+    "github:itstimetoosleep/ding-prize---your-bilibili-lottery-notifier": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1061857348",
+      "canonicalUrl": "https://github.com/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier"
+    },
+    "github:iuroc/bilidown": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:iyear/biligo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "419978996",
+      "canonicalUrl": "https://github.com/iyear/biligo"
+    },
+    "github:iyear/biligo-live": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "424256010",
+      "canonicalUrl": "https://github.com/iyear/biligo-live"
+    },
+    "github:j4rviscmd/bilibili-downloader-gui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1030204365",
+      "canonicalUrl": "https://github.com/j4rviscmd/bilibili-downloader-gui"
+    },
+    "github:jamesbaijun/bilispirit": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "536112728",
+      "canonicalUrl": "https://github.com/JamesBaiJun/BiliSpirit"
+    },
+    "github:jasonkhew96/biliroaming-go-server": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "329613788",
+      "canonicalUrl": "https://github.com/JasonKhew96/biliroaming-go-server"
+    },
+    "github:javazeroo/bilibili_senior_llm": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "889350643",
+      "canonicalUrl": "https://github.com/JavaZeroo/bilibili_senior_llm"
+    },
+    "github:jay3-yy/bilipai": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1105932355",
+      "canonicalUrl": "https://github.com/jay3-yy/BiliPai"
+    },
+    "github:jayvin-leung/bilibili-memo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "941032333",
+      "canonicalUrl": "https://github.com/Jayvin-Leung/Bilibili-Memo"
+    },
+    "github:jayvin-leung/bilibili-search-filter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1038503498",
+      "canonicalUrl": "https://github.com/Jayvin-Leung/Bilibili-Search-Filter"
+    },
+    "github:jayvin-leung/bilibili-upload-filter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1031131972",
+      "canonicalUrl": "https://github.com/Jayvin-Leung/Bilibili-Upload-Filter"
+    },
+    "github:jefferyhcool/bilinote": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "965494890",
+      "canonicalUrl": "https://github.com/JefferyHcool/BiliNote"
+    },
+    "github:jerryshell/better-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "478028466",
+      "canonicalUrl": "https://github.com/jerryshell/better-bilibili"
+    },
+    "github:jerryshell/bili-blocklist-sync": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "676927270",
+      "canonicalUrl": "https://github.com/jerryshell/bili-blocklist-sync"
+    },
+    "github:jiaqizjq/bilibilitask": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "313492847",
+      "canonicalUrl": "https://github.com/JiaQiZJQ/bilibiliTask"
+    },
+    "github:jingfelix/bilifm": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "410185217",
+      "canonicalUrl": "https://github.com/jingfelix/BiliFM"
+    },
+    "github:jingyuexing/bilibiliapi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "257268277",
+      "canonicalUrl": "https://github.com/jingyuexing/bilibiliAPI"
+    },
+    "github:jiran214/chatbilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "625253217",
+      "canonicalUrl": "https://github.com/jiran214/chatBilibili"
+    },
+    "github:jkfujr/bililiverecorder.cli-ds": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "627356587",
+      "canonicalUrl": "https://github.com/jkfujr/BililiveRecorder.cli-ds"
+    },
+    "github:jmpotato/bilibili-live-danmu-rs": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530961519",
+      "canonicalUrl": "https://github.com/JmPotato/bilibili-live-danmu-rs"
+    },
+    "github:joinchang/bililoader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "968726852",
+      "canonicalUrl": "https://github.com/JoinChang/BiliLoader"
+    },
+    "github:jonssonyan/bilibili-danmu": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "335682611",
+      "canonicalUrl": "https://github.com/jonssonyan/bilibili-danmu"
+    },
+    "github:jqwgt/bilibili-favlist-classifier": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "910851069",
+      "canonicalUrl": "https://github.com/jqwgt/bilibili-favlist-classifier"
+    },
+    "github:judgeou/bilibili-api-client": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "493989637",
+      "canonicalUrl": "https://github.com/judgeou/bilibili-api-client"
+    },
+    "github:kafuuneko/bilidownload": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "421685717",
+      "canonicalUrl": "https://github.com/KafuuNeko/BiliDownload"
+    },
+    "github:kagurazakapaimon/bilibili-comment-manage": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "936408214",
+      "canonicalUrl": "https://github.com/KagurazakaPaimon/bilibili-comment-manage"
+    },
+    "github:kaguya233qwq/bilink": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:kaixinol/bilicache2mp4": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "525208789",
+      "canonicalUrl": "https://github.com/kaixinol/BiliCache2MP4"
+    },
+    "github:kangpeiqin/bilivideo_down": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "814584737",
+      "canonicalUrl": "https://github.com/kangpeiqin/bilivideo_down"
+    },
+    "github:karben233/bili-hardcore": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "960498359",
+      "canonicalUrl": "https://github.com/Karben233/bili-hardcore"
+    },
+    "github:kaynewang/bilibili-manga-downloader": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "813609118",
+      "canonicalUrl": "https://github.com/KayneWang/bilibili-manga-downloader"
+    },
+    "github:kaze-k/bilibili-bangumi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "679617287",
+      "canonicalUrl": "https://github.com/kaze-k/bilibili-bangumi"
+    },
+    "github:keithfeng425/bilibili-qq-bot": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "649615309",
+      "canonicalUrl": "https://github.com/keithfeng425/Bilibili-QQ-BOT"
+    },
+    "github:keleus/bewlycat": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "938742406",
+      "canonicalUrl": "https://github.com/keleus/BewlyCat"
+    },
+    "github:keluokeda/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "963243144",
+      "canonicalUrl": "https://github.com/keluokeda/Bilibili"
+    },
+    "github:kevinlinvk/bilifavdown": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "962007018",
+      "canonicalUrl": "https://github.com/kevinlinvk/bilifavdown"
+    },
+    "github:kghost/bilibili-area-limit": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "181557746",
+      "canonicalUrl": "https://github.com/kghost/bilibili-area-limit"
+    },
+    "github:kimmyxyc/bililive-auto-streaming": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "597662310",
+      "canonicalUrl": "https://github.com/KimmyXYC/BiliLive-Auto-Streaming"
+    },
+    "github:kis2show/bilipala-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "922378308",
+      "canonicalUrl": "https://github.com/Kis2Show/BiliPala-Downloader"
+    },
+    "github:kkkunny/bilitv": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1083099846",
+      "canonicalUrl": "https://github.com/kkkunny/blt"
+    },
+    "github:knva/nonebot_plugin_biliav": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "344402168",
+      "canonicalUrl": "https://github.com/knva/nonebot_plugin_biliav"
+    },
+    "github:koril33/bilix": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "974771835",
+      "canonicalUrl": "https://github.com/Koril33/bilix"
+    },
+    "github:kr328/bilibili-subtitle-tweaks": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "599734861",
+      "canonicalUrl": "https://github.com/Kr328/bilibili-subtitle-tweaks"
+    },
+    "github:krisxia0506/bilibili-watcher": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "978172583",
+      "canonicalUrl": "https://github.com/krisxia0506/bilibili-watcher"
+    },
+    "github:kurris/bilibilidanmu": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "293586290",
+      "canonicalUrl": "https://github.com/Kurris/BilibiliDanMu"
+    },
+    "github:kushidou/bili-notice-hoshino": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "496452713",
+      "canonicalUrl": "https://github.com/kushidou/bili-notice-hoshino"
+    },
+    "github:lambdaexpression/bilibililivemonitordocker": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "818145500",
+      "canonicalUrl": "https://github.com/LambdaExpression/BilibiliLiveMonitorDocker"
+    },
+    "github:lanbinleo/bili2text": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "723252084",
+      "canonicalUrl": "https://github.com/lanbinleo/bili2text"
+    },
+    "github:lanmeix/imit_bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "501554559",
+      "canonicalUrl": "https://github.com/LanMeiX/Imit_Bilibili"
+    },
+    "github:lanyangyin/obsscripts-bilibili-live": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "812028681",
+      "canonicalUrl": "https://github.com/lanyangyin/OBSscripts-bilibili-live"
+    },
+    "github:lanyeeee/bilibili-manga-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "878160169",
+      "canonicalUrl": "https://github.com/lanyeeee/bilibili-manga-downloader"
+    },
+    "github:lanyeeee/bilibili-manga-watermark-remover": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "821559862",
+      "canonicalUrl": "https://github.com/lanyeeee/bilibili-manga-watermark-remover"
+    },
+    "github:lanyeeee/bilibili-video-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1016059919",
+      "canonicalUrl": "https://github.com/lanyeeee/bilibili-video-downloader"
+    },
+    "github:lazyscar/bilibili-to-english": {
+      "status": "discontinued",
+      "reason": "maintainer_notice",
+      "httpStatus": 200,
+      "projectId": "847392614",
+      "canonicalUrl": "https://github.com/LazyScar/BiliBili-To-English",
+      "evidenceUrl": "https://github.com/LazyScar/BiliBili-To-English/blob/be273557502ae86c587f93033d84c8a2d805a746/README.md#L19"
+    },
+    "github:lc6464/bilibilidecryptor": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "487451019",
+      "canonicalUrl": "https://github.com/lc6464/BiliBiliDecryptor"
+    },
+    "github:lecepin/bilibili-download": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "487205265",
+      "canonicalUrl": "https://github.com/lecepin/bilibili-download"
+    },
+    "github:leiurayer/downkyi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "324473895",
+      "canonicalUrl": "https://github.com/leiurayer/downkyi"
+    },
+    "github:lemonmindyes/bilibili_comment_crawl": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "577735269",
+      "canonicalUrl": "https://github.com/lemonmindyes/bilibili_comment_crawl"
+    },
+    "github:leochen98/biliraffle": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "204291041",
+      "canonicalUrl": "https://github.com/LeoChen98/BiliRaffle"
+    },
+    "github:leonnov/bilihub": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:liangyuxuan/bilibili-live-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "442653557",
+      "canonicalUrl": "https://github.com/LiangYuxuan/bilibili-live-helper"
+    },
+    "github:lightquantumarchive/bililive-rs": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "378491122",
+      "canonicalUrl": "https://github.com/LightQuantumArchive/bililive-rs"
+    },
+    "github:lihe07/bilibili_comics_downloader": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "492682698",
+      "canonicalUrl": "https://github.com/lihe07/bilibili_comics_downloader"
+    },
+    "github:lilei2603/bilibili-follow": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "508636901",
+      "canonicalUrl": "https://github.com/lilei2603/bilibili-follow"
+    },
+    "github:lililili-student/bilibili-newvideo-tracker": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "925954060",
+      "canonicalUrl": "https://github.com/lililili-student/bilibili-newvideo-tracker"
+    },
+    "github:limitcool/bilistream": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "509315971",
+      "canonicalUrl": "https://github.com/limitcool/bilistream"
+    },
+    "github:liqi0816/bilitwin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "95183449",
+      "canonicalUrl": "https://github.com/liqi0816/bilitwin"
+    },
+    "github:liqwang/bilibili-viewcount-booster": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "779192281",
+      "canonicalUrl": "https://github.com/liqwang/bilibili-viewcount-booster"
+    },
+    "github:little-data/bili_up_data_card": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1111997968",
+      "canonicalUrl": "https://github.com/Little-Data/bili_UP_data_card"
+    },
+    "github:littleplus/bilibili-album-download": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "188825131",
+      "canonicalUrl": "https://github.com/littleplus/Bilibili-Album-Download"
+    },
+    "github:liuxian496/iceborne": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "680655204",
+      "canonicalUrl": "https://github.com/liuxian496/iceborne"
+    },
+    "github:ljason77/bilibili-webhook": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:lkeme/bilihelper-personal": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "196676016",
+      "canonicalUrl": "https://github.com/lkeme/BiliHelper-personal"
+    },
+    "github:lmdy-official/bilibili-sc-monitor-desktop": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1099415164",
+      "canonicalUrl": "https://github.com/lmdy-Official/Bilibili-SC-Monitor-Desktop"
+    },
+    "github:locez/bilihud": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1120102387",
+      "canonicalUrl": "https://github.com/locez/bilihud"
+    },
+    "github:lonelyion/bilibili-stats-badges": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "391430080",
+      "canonicalUrl": "https://github.com/lonelyion/bilibili-stats-badges"
+    },
+    "github:lorniu/bilibili.el": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "638084594",
+      "canonicalUrl": "https://github.com/lorniu/bilibili.el"
+    },
+    "github:lovegaoshi/azusa-player-mobile": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "637416550",
+      "canonicalUrl": "https://github.com/lovegaoshi/azusa-player-mobile"
+    },
+    "github:lovegaoshi/bili-music-segmenter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "497686832",
+      "canonicalUrl": "https://github.com/lovegaoshi/bili-music-segmenter"
+    },
+    "github:lovelyyoshino/bilibili-live-api": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "123521958",
+      "canonicalUrl": "https://github.com/lovelyyoshino/Bilibili-Live-API"
+    },
+    "github:lrhtony/biliemoji": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "310362157",
+      "canonicalUrl": "https://github.com/lrhtony/BiliEmoji"
+    },
+    "github:lrzjbyx/bilibili_video_convert_pdf": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "531751293",
+      "canonicalUrl": "https://github.com/lrzjbyx/Bilibili_video_convert_pdf"
+    },
+    "github:lsqkk/bili-card": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1141218269",
+      "canonicalUrl": "https://github.com/lsqkk/bili-card"
+    },
+    "github:ltxlong/bilibili-sc-record": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "741059169",
+      "canonicalUrl": "https://github.com/ltxlong/bilibili-sc-record"
+    },
+    "github:ltzu929/bilibili-xml": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "900741822",
+      "canonicalUrl": "https://github.com/ltzu929/bilibili-xml"
+    },
+    "github:lu-jiejie/bili-live-listener": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "557233136",
+      "canonicalUrl": "https://github.com/Lu-Jiejie/bili-live-listener"
+    },
+    "github:lucaslee99/youlive2bili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "612480948",
+      "canonicalUrl": "https://github.com/LucasLee99/youlive2bili"
+    },
+    "github:lucinhu/bili_you": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "597451333",
+      "canonicalUrl": "https://github.com/lucinhu/bili_you"
+    },
+    "github:luckypuppy514/bilibili-markdown": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "547903740",
+      "canonicalUrl": "https://github.com/LuckyPuppy514/Bilibili-Markdown"
+    },
+    "github:luern0313/wristbilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "151822173",
+      "canonicalUrl": "https://github.com/luern0313/WristBilibili"
+    },
+    "github:lushan123888/bilibili-captions": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1131537886",
+      "canonicalUrl": "https://github.com/LuShan123888/video-captions"
+    },
+    "github:luyanci/bilibili-gist-py": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "806041343",
+      "canonicalUrl": "https://github.com/luyanci/bilibili-gist-py"
+    },
+    "github:lvusyy/bilisub": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "940889845",
+      "canonicalUrl": "https://github.com/lvusyy/biliSub"
+    },
+    "github:lxfly2000/bililiveautodanmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "482471970",
+      "canonicalUrl": "https://github.com/lxfly2000/BililiveAutoDanmaku"
+    },
+    "github:lyzoris/bilibili-usercomponenttag": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "558833371",
+      "canonicalUrl": "https://github.com/lyzoris/Bilibili-UserComponentTag"
+    },
+    "github:magi2b0y/bilibilicomments": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "447579193",
+      "canonicalUrl": "https://github.com/Magi2B0y/BilibiliComments"
+    },
+    "github:magicdawn/bilibili-gate": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "481903107",
+      "canonicalUrl": "https://github.com/magicdawn/Bilibili-Gate"
+    },
+    "github:majjcom/bilidownloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "396770398",
+      "canonicalUrl": "https://github.com/Majjcom/BiliDownloader"
+    },
+    "github:maredevi/bilibili-tui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1126564621",
+      "canonicalUrl": "https://github.com/MareDevi/bilibili-tui"
+    },
+    "github:mark9804/bilibili-danmaku-regex": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "216140945",
+      "canonicalUrl": "https://github.com/mark9804/bilibili-danmaku-regex"
+    },
+    "github:maxchang3/bilireveal": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "644335737",
+      "canonicalUrl": "https://github.com/maxchang3/BiliReveal"
+    },
+    "github:maxchang3/biliscrollreverser": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "611883969",
+      "canonicalUrl": "https://github.com/maxchang3/BiliScrollReverser"
+    },
+    "github:maxchang3/hexo-bilibili-card": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "338040406",
+      "canonicalUrl": "https://github.com/maxchang3/hexo-bilibili-card"
+    },
+    "github:mcl0z/bili_video_downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1031097106",
+      "canonicalUrl": "https://github.com/mcl0z/bili_video_downloader"
+    },
+    "github:mengshouer/nonebot_plugin_analysis_bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "348227410",
+      "canonicalUrl": "https://github.com/mengshouer/nonebot_plugin_analysis_bilibili"
+    },
+    "github:mengxinyuan638/nonebot-plugin-bilibili-yuan": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "589089031",
+      "canonicalUrl": "https://github.com/mengxinyuan638/nonebot-plugin-bilibili-yuan"
+    },
+    "github:merlynallen/bilibili_danmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "447273165",
+      "canonicalUrl": "https://github.com/MerlynAllen/bilibili_danmaku"
+    },
+    "github:mgmcn/bilibiliwordcloud": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "606401731",
+      "canonicalUrl": "https://github.com/MGMCN/bilibiliWordCloud"
+    },
+    "github:mikephemera/homeassistant-bililiverecorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "925561362",
+      "canonicalUrl": "https://github.com/mikephemera/HomeAssistant-BililiveRecorder"
+    },
+    "github:mikumifa/bilisharemall": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "871207332",
+      "canonicalUrl": "https://github.com/mikumifa/BiliShareMall"
+    },
+    "github:mikumifa/bilitickerbuy": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "631542148",
+      "canonicalUrl": "https://github.com/mikumifa/biliTickerBuy"
+    },
+    "github:minured/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "281702879",
+      "canonicalUrl": "https://github.com/minured/bilibili"
+    },
+    "github:mioayaya/fake_bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "465758095",
+      "canonicalUrl": "https://github.com/Mioayaya/fake_bilibili"
+    },
+    "github:misaka-l/misakabiliapi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "666989799",
+      "canonicalUrl": "https://github.com/Misaka-L/MisakaBiliApi"
+    },
+    "github:misaka10571/bilibili-cheese-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "961941182",
+      "canonicalUrl": "https://github.com/Misaka10571/bilibili-cheese-downloader"
+    },
+    "github:missde/edge-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "623504296",
+      "canonicalUrl": "https://github.com/Missde/Edge-Bilibili"
+    },
+    "github:mk-ling/bilibili_song_player": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "554054993",
+      "canonicalUrl": "https://github.com/mk-ling/Bilibili_Song_Player"
+    },
+    "github:mmyo456/bilianalysis": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "639001796",
+      "canonicalUrl": "https://github.com/mmyo456/BiliAnalysis"
+    },
+    "github:mntmdev/bilidown_lite": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "222590105",
+      "canonicalUrl": "https://github.com/MNTMDEV/bilidown_lite"
+    },
+    "github:moemu/bilibili-favorites-list-saver": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "420098825",
+      "canonicalUrl": "https://github.com/Moemu/BiliBili-favorites-list-saver"
+    },
+    "github:molihuan/bilibilicachevideomerge": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "581826667",
+      "canonicalUrl": "https://github.com/molihuan/BilibiliCacheVideoMerge"
+    },
+    "github:molihuan/bilibilicachevideomergepython": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "667883615",
+      "canonicalUrl": "https://github.com/molihuan/BilibiliCacheVideoMergePython"
+    },
+    "github:momoyatw/bilibili_manga_downloader": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "462360919",
+      "canonicalUrl": "https://github.com/MOMOYATW/bilibili_manga_downloader"
+    },
+    "github:monkeywie/gopeed-extension-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "832508588",
+      "canonicalUrl": "https://github.com/monkeyWie/gopeed-extension-bilibili"
+    },
+    "github:monsterhhe/bili-msg-read": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "517334322",
+      "canonicalUrl": "https://github.com/monSteRhhe/bili-msg-read"
+    },
+    "github:monsterhhe/bilibili-dynamic-del": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "408665023",
+      "canonicalUrl": "https://github.com/monSteRhhe/bilibili-dynamic-del"
+    },
+    "github:mooeantoal/bili_own": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:moraxyc/bililiveauto": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "524260733",
+      "canonicalUrl": "https://github.com/Moraxyc/Bililiveauto"
+    },
+    "github:motoorikashin/bilibili-old": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "236897691",
+      "canonicalUrl": "https://github.com/MotooriKashin/Bilibili-Old"
+    },
+    "github:motoorikashin/bilibiliplayer": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "555662802",
+      "canonicalUrl": "https://github.com/MotooriKashin/bilibiliplayer"
+    },
+    "github:mouxiaohui/bili-go": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "475257628",
+      "canonicalUrl": "https://github.com/mouxiaohui/bili-go"
+    },
+    "github:moyuweiqing/bilibili-barrage-analysis": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "350653914",
+      "canonicalUrl": "https://github.com/moyuweiqing/bilibili-barrage-analysis"
+    },
+    "github:mozhu811/oh-my-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "374487150",
+      "canonicalUrl": "https://github.com/mozhu811/oh-my-helper"
+    },
+    "github:mrbzbz/bilibili-video-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "757847346",
+      "canonicalUrl": "https://github.com/MrBZBZ/Bilibili-Video-Downloader"
+    },
+    "github:msojocs/bilibili-linux": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "491511991",
+      "canonicalUrl": "https://github.com/msojocs/bilibili-linux"
+    },
+    "github:muedsa/bilibili-plugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "894251165",
+      "canonicalUrl": "https://github.com/muedsa/bilibili-plugin"
+    },
+    "github:muedsa/bilibililivetv": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "470868569",
+      "canonicalUrl": "https://github.com/muedsa/BilibiliLiveTV"
+    },
+    "github:mundane799699/bilibili-history-wxt": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "989387269",
+      "canonicalUrl": "https://github.com/mundane799699/bilibili-history-wxt"
+    },
+    "github:munmunmiao/bilibilivideodownload": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:mwxmmy/biliupforjava": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "705116114",
+      "canonicalUrl": "https://github.com/mwxmmy/biliupforjava"
+    },
+    "github:naaammme/bilibili-tools": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "1008461434",
+      "canonicalUrl": "https://github.com/naaammme/bilibili-tools"
+    },
+    "github:naibowang/bilibili-xmlsubtitle-to-ass": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "444897676",
+      "canonicalUrl": "https://github.com/NaiboWang/Bilibili-XMLSubtitle-to-ASS"
+    },
+    "github:nanssye/bilisearchplugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "937500416",
+      "canonicalUrl": "https://github.com/NanSsye/BiliSearchPlugin"
+    },
+    "github:naptie/bilidownload": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "358886274",
+      "canonicalUrl": "https://github.com/Naptie/BiliDownload"
+    },
+    "github:nasawz/lucky_bilibili_web": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "202873261",
+      "canonicalUrl": "https://github.com/nasawz/lucky_bilibili_web"
+    },
+    "github:natescarlet/bilibili-live-notification": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "323705330",
+      "canonicalUrl": "https://github.com/NateScarlet/bilibili-live-notification"
+    },
+    "github:nauxscript/bilive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "584693904",
+      "canonicalUrl": "https://github.com/Nauxscript/bilive"
+    },
+    "github:nekoer/mirai-plugins-bilibili": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:nemo2011/bilibili-api": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "486166210",
+      "canonicalUrl": "https://github.com/Nemo2011/bilibili-api"
+    },
+    "github:nemo2011/bilibili-api-ts": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "527419389",
+      "canonicalUrl": "https://github.com/Nemo2011/bilibili-api-ts"
+    },
+    "github:nemo2011/bilidown": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "529777578",
+      "canonicalUrl": "https://github.com/Nemo2011/BiliDown"
+    },
+    "github:netherxiaoyu/bilibili-live-recorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "716431939",
+      "canonicalUrl": "https://github.com/NetherXiaoYu/bilibili-live-recorder"
+    },
+    "github:neutralization/bilibilirankingscripts": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "340853885",
+      "canonicalUrl": "https://github.com/Neutralization/BiliBiliRankingScripts"
+    },
+    "github:nfe-w/bili_dynamic_push": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "349911706",
+      "canonicalUrl": "https://github.com/nfe-w/bili_dynamic_push"
+    },
+    "github:nicennnnnnnlee/bilibilidown": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "167133606",
+      "canonicalUrl": "https://github.com/nICEnnnnnnnLee/BilibiliDown"
+    },
+    "github:nicerwang/bili_video_speed_controller": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "468787533",
+      "canonicalUrl": "https://github.com/NicerWang/Bili_Video_Speed_Controller"
+    },
+    "github:nightstream/bilimap": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "226446995",
+      "canonicalUrl": "https://github.com/nightstream/bilimap"
+    },
+    "github:nilaoda/bbdown": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "282637924",
+      "canonicalUrl": "https://github.com/nilaoda/BBDown"
+    },
+    "github:ninzore/bilibili-captain": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "397892777",
+      "canonicalUrl": "https://github.com/Ninzore/bilibili-captain"
+    },
+    "github:niuhuan/bili-cli-rs": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "457724000",
+      "canonicalUrl": "https://github.com/niuhuan/bili-cli-rs"
+    },
+    "github:niuhuan/bilirust": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "438890956",
+      "canonicalUrl": "https://github.com/niuhuan/bilirust"
+    },
+    "github:nomination-nrb/visualbilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "567348989",
+      "canonicalUrl": "https://github.com/Nomination-NRB/VisualBilibili"
+    },
+    "github:nothing1024/bilibili-block-extension": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1088538505",
+      "canonicalUrl": "https://github.com/Nothing1024/bilibili-block-extension"
+    },
+    "github:nya-wsl/bili_travail": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "919041165",
+      "canonicalUrl": "https://github.com/Nya-WSL/bili_travail"
+    },
+    "github:ocyss/bilibili-music": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "813659718",
+      "canonicalUrl": "https://github.com/Ocyss/wasm-music"
+    },
+    "github:ohnkytablabdey/sagumeautomata": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "366069734",
+      "canonicalUrl": "https://github.com/OhnkytaBlabdey/SagumeAutomata"
+    },
+    "github:olafzhang/bilib": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "303242841",
+      "canonicalUrl": "https://github.com/OlafZhang/bilib"
+    },
+    "github:onlycharacters/bilibili-remove-live-giftbar": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "653662746",
+      "canonicalUrl": "https://github.com/OnlyCharacters/Bilibili-Remove-Live-Giftbar"
+    },
+    "github:open17/bilibili-downloader-py": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "686400671",
+      "canonicalUrl": "https://github.com/mghanw/Bilibili-Downloader-py"
+    },
+    "github:orangelckc/bili-bot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "590671688",
+      "canonicalUrl": "https://github.com/orangelckc/bili-bot"
+    },
+    "github:ordinaryroad-project/ordinaryroad-bilibili-live": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "586144249",
+      "canonicalUrl": "https://github.com/OrdinaryRoad-Project/ordinaryroad-bilibili-live"
+    },
+    "github:otomadwiki/mediawiki-extension-bilibiliinfo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "392100042",
+      "canonicalUrl": "https://github.com/OtomadWiki/mediawiki-extension-BilibiliInfo"
+    },
+    "github:otonashiaki/material-douden-tool": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "460408263",
+      "canonicalUrl": "https://github.com/OToNaShiAKi/material-douden-tool"
+    },
+    "github:owendswang/download-pictures-from-bilibili-timeline": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "339706595",
+      "canonicalUrl": "https://github.com/owendswang/Download-Pictures-from-Bilibili-Timeline"
+    },
+    "github:pacexy/userscript-bilibili-comment-search": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "649229387",
+      "canonicalUrl": "https://github.com/pacexy/userscript-bilibili-comment-search"
+    },
+    "github:pandagao/bilibili-live": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "80085064",
+      "canonicalUrl": "https://github.com/pandaGao/bilibili-live"
+    },
+    "github:pandagao/bilibili-live-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "88333225",
+      "canonicalUrl": "https://github.com/pandaGao/bilibili-live-helper"
+    },
+    "github:pc6live/bilibili-joybook-tampermonkey": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "261941111",
+      "canonicalUrl": "https://github.com/PC6live/bilibili-joybook-tampermonkey"
+    },
+    "github:pchpub/biliroaming-rust-server": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "515955416",
+      "canonicalUrl": "https://github.com/pchpub/BiliRoaming-Rust-Server"
+    },
+    "github:peacefulprogram/bilibilitv": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "570741330",
+      "canonicalUrl": "https://github.com/peacefulprogram/BilibiliTv"
+    },
+    "github:persist-1/bilibili_commenthunter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1010359650",
+      "canonicalUrl": "https://github.com/persist-1/bilibili_CommentHunter"
+    },
+    "github:phy-lei/bili-live-machine": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "628912683",
+      "canonicalUrl": "https://github.com/phy-lei/bili-live-machine"
+    },
+    "github:pk5ls20/hexo-bilibili-plus": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "595436812",
+      "canonicalUrl": "https://github.com/pk5ls20/hexo-bilibili-plus"
+    },
+    "github:pldz1/browser-bilibili-monitor-plugin": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:posartor/bilibili_live": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "619481729",
+      "canonicalUrl": "https://github.com/Posartor/bilibili_live"
+    },
+    "github:posthumz/wider-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "770817093",
+      "canonicalUrl": "https://github.com/posthumz/wider-bilibili"
+    },
+    "github:powersee/bilibili_unread": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "287147171",
+      "canonicalUrl": "https://github.com/powersee/bilibili_unread"
+    },
+    "github:predidit/bilineo": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "762676700",
+      "canonicalUrl": "https://github.com/Predidit/BiliNeo"
+    },
+    "github:privilege-privacy/bilibackup": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "493458153",
+      "canonicalUrl": "https://github.com/Privilege-privacy/BiliBackup"
+    },
+    "github:puzzlemoondev/bililiverecorder-webhook-docker": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "591647380",
+      "canonicalUrl": "https://github.com/puzzlemoondev/BililiveRecorder-webhook-docker"
+    },
+    "github:qianjiachun/bilibili-danmaku-tracker": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "419685262",
+      "canonicalUrl": "https://github.com/qianjiachun/bilibili-danmaku-tracker"
+    },
+    "github:qiaoshouzi/bilibililiveautorec": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "473711209",
+      "canonicalUrl": "https://github.com/qiaoshouzi/BiliBiliLiveAutoRec"
+    },
+    "github:qidian55/bilibilitv1.6.6-repair": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "640466426",
+      "canonicalUrl": "https://github.com/qidian55/bilibilitv1.6.6-repair"
+    },
+    "github:qihaiqianqiu/bilibili-purifier": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1143788207",
+      "canonicalUrl": "https://github.com/qihaiqianqiu/bilibili-purifier"
+    },
+    "github:qingmeng1/bilijump-ai": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "955304103",
+      "canonicalUrl": "https://github.com/qingmeng1/bilijump-ai"
+    },
+    "github:qiweiii/bili-feed-history": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "969973058",
+      "canonicalUrl": "https://github.com/qiweiii/bili-feed-history"
+    },
+    "github:quincyzhang03/ddbot-advanced-bilibili-notify": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "967356280",
+      "canonicalUrl": "https://github.com/QuincyZhang03/DDbot-advanced-bilibili-notify"
+    },
+    "github:qwqishidden/bilibilijson2srt": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "761075609",
+      "canonicalUrl": "https://github.com/QwQIsHidden/bilibilijson2srt"
+    },
+    "github:qydysky/bili_danmu": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "295413613",
+      "canonicalUrl": "https://github.com/qydysky/bili_danmu"
+    },
+    "github:r3inbowari/bilicoin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "286560521",
+      "canonicalUrl": "https://github.com/r3inbowari/bilicoin"
+    },
+    "github:radekyspec/biliauth.py": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "453912934",
+      "canonicalUrl": "https://github.com/Radekyspec/BiliAuth.py"
+    },
+    "github:radiumag/bilibili-favorites": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "897126007",
+      "canonicalUrl": "https://github.com/RadiumAg/bilibili-favorites"
+    },
+    "github:rat857/bilibili_music": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "708795879",
+      "canonicalUrl": "https://github.com/rat857/bilibili_music"
+    },
+    "github:raven-tu/bili_live_bitrate_ug": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "989738425",
+      "canonicalUrl": "https://github.com/Raven-tu/bili_live_bitrate_ug"
+    },
+    "github:raywangqvq/bilibilitoolpro": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "436286849",
+      "canonicalUrl": "https://github.com/RayWangQvQ/BiliBiliToolPro"
+    },
+    "github:re-biliterminal/bilizepam-compose": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "912484332",
+      "canonicalUrl": "https://github.com/Re-BiliTerminal/BiliZepam-Compose"
+    },
+    "github:realbebetter/bilibili-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "582326606",
+      "canonicalUrl": "https://github.com/RealBeBetter/bilibili-helper"
+    },
+    "github:reekystive/bilibili-ports": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "491600675",
+      "canonicalUrl": "https://github.com/lennondotw/bilibili-ports"
+    },
+    "github:reisen7/bilibilicrawle": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "904514319",
+      "canonicalUrl": "https://github.com/reisen7/bilibiliCrawle"
+    },
+    "github:remkeeper/bililine_gui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "733844040",
+      "canonicalUrl": "https://github.com/RemKeeper/BiliLine_GUI"
+    },
+    "github:renmu123/biliapi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "717959805",
+      "canonicalUrl": "https://github.com/renmu123/biliAPI"
+    },
+    "github:renmu123/bililive-tools": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "684985729",
+      "canonicalUrl": "https://github.com/renmu123/biliLive-tools"
+    },
+    "github:reorx/minimal-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "605938816",
+      "canonicalUrl": "https://github.com/reorx/minimal-bilibili"
+    },
+    "github:resistanceto/minibili-web": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1074139955",
+      "canonicalUrl": "https://github.com/ResistanceTo/MiniBili-WEB"
+    },
+    "github:rev-unit/bilirec": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "504100363",
+      "canonicalUrl": "https://github.com/REV-Unit/BiliRec"
+    },
+    "github:reveever/biliapi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "477245177",
+      "canonicalUrl": "https://github.com/reveever/biliapi"
+    },
+    "github:revenliu/bilibilipurify": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1089715392",
+      "canonicalUrl": "https://github.com/RevenLiu/BilibiliPurify"
+    },
+    "github:revenliu/bilitouch": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1121882262",
+      "canonicalUrl": "https://github.com/RevenLiu/BiliTouch"
+    },
+    "github:richardilmare/bilibilivideoprocessor": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "972665182",
+      "canonicalUrl": "https://github.com/RichardILMARE/bilibiliVideoProcessor"
+    },
+    "github:richasy/bili-kernel": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "830498645",
+      "canonicalUrl": "https://github.com/Richasy/bili-kernel"
+    },
+    "github:richasy/bili.copilot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "666300276",
+      "canonicalUrl": "https://github.com/Richasy/Bili.Copilot"
+    },
+    "github:richasy/bili.mac.menubar": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530665615",
+      "canonicalUrl": "https://github.com/Richasy/Bili.Mac.MenuBar"
+    },
+    "github:richasy/bili.uwp": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "372096057",
+      "canonicalUrl": "https://github.com/Richasy/Bili.Uwp"
+    },
+    "github:roinflam/bilibili_spider": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "900847376",
+      "canonicalUrl": "https://github.com/Roinflam/bilibili_spider"
+    },
+    "github:rongchenlin/bilibili-lucky-draw": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "609910953",
+      "canonicalUrl": "https://github.com/rongchenlin/BiliBili-Lucky-Draw"
+    },
+    "github:rovniced/bilibili-skin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "477320253",
+      "canonicalUrl": "https://github.com/Rovniced/bilibili-skin"
+    },
+    "github:rpeng666/bili_downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "972454231",
+      "canonicalUrl": "https://github.com/Rpeng666/bili_downloader"
+    },
+    "github:rsplwe/bili-live-hime": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1133554710",
+      "canonicalUrl": "https://github.com/Rsplwe/bili-live-hime"
+    },
+    "github:rssyly/bilifilter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "658185232",
+      "canonicalUrl": "https://github.com/RSSYLY/BiliFilter"
+    },
+    "github:rubyrose-tat/bilibili_data_analysis-clout_prediction": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "442514378",
+      "canonicalUrl": "https://github.com/RubyRose-TAT/bilibili_Data_Analysis-Clout_Prediction"
+    },
+    "github:ruliareader/plugin.bilibili-manga": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "709117422",
+      "canonicalUrl": "https://github.com/RuliaReader/plugin.bilibili-manga"
+    },
+    "github:rxliuli/bilibili-markdown": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "748597281",
+      "canonicalUrl": "https://github.com/rxliuli/bilibili-markdown"
+    },
+    "github:ryrienorth/bilibili_video_download_reburn": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "853854467",
+      "canonicalUrl": "https://github.com/RyrieNorth/bilibili_video_download_reburn"
+    },
+    "github:sakurairinaqwq/bilibili-shield": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1123620905",
+      "canonicalUrl": "https://github.com/Sakurairinaqwq/Bilibili-Shield"
+    },
+    "github:sandboxdream/bilibili_lottery_dynamic_del": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "413145050",
+      "canonicalUrl": "https://github.com/sandboxdream/bilibili_lottery_dynamic_del"
+    },
+    "github:sansan0/bilibili-comment-analyzer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "995390562",
+      "canonicalUrl": "https://github.com/sansan0/bilibili-comment-analyzer"
+    },
+    "github:sarogar559/bilitv": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1137349189",
+      "canonicalUrl": "https://github.com/sarogar559/BiliTV"
+    },
+    "github:scottsloan/bili23-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "466390618",
+      "canonicalUrl": "https://github.com/ScottSloan/Bili23-Downloader"
+    },
+    "github:scottsloan/bili23-downloader-cli": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "564570880",
+      "canonicalUrl": "https://github.com/ScottSloan/Bili23-Downloader-CLI"
+    },
+    "github:sdlmoe/yabapi": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "437756989",
+      "canonicalUrl": "https://github.com/SDLMoe/Yabapi"
+    },
+    "github:searchstars/hyperbilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "764617003",
+      "canonicalUrl": "https://github.com/Searchstars/HyperBilibili"
+    },
+    "github:see-night/bililive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "204503124",
+      "canonicalUrl": "https://github.com/See-Night/BiliLive"
+    },
+    "github:seyyu0015/blivecharts": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "485691218",
+      "canonicalUrl": "https://github.com/Seyyu0015/BliveCharts"
+    },
+    "github:sgpublic/bilibangumidownloader": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "359706812",
+      "canonicalUrl": "https://github.com/sgpublic/BiliBangumiDownloader"
+    },
+    "github:shadow403/nonebot_plugin_bilirequestall": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "544810995",
+      "canonicalUrl": "https://github.com/Shadow403/nonebot_plugin_BiliRequestAll"
+    },
+    "github:shanmiteko/lotteryautoscript": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "384606320",
+      "canonicalUrl": "https://github.com/shanmiteko/LotteryAutoScript"
+    },
+    "github:sheep-realms/bilibili-popups": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "439607128",
+      "canonicalUrl": "https://github.com/sheep-realms/Bilibili-Popups"
+    },
+    "github:shr-go/bili_live_tui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "539051160",
+      "canonicalUrl": "https://github.com/shr-go/bili_live_tui"
+    },
+    "github:shynome/bilive-oauth2": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "612445398",
+      "canonicalUrl": "https://github.com/shynome/bilive-oauth2"
+    },
+    "github:silentely/bili-calendar": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1025694225",
+      "canonicalUrl": "https://github.com/Silentely/Bili-Calendar"
+    },
+    "github:silie666/bilibililottery": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "335830950",
+      "canonicalUrl": "https://github.com/silie666/bilibiliLottery"
+    },
+    "github:simon300000/bili-api": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "177334732",
+      "canonicalUrl": "https://github.com/simon300000/bili-api"
+    },
+    "github:simon300000/bilibili-live-ws": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "182231865",
+      "canonicalUrl": "https://github.com/simon300000/bilibili-live-ws"
+    },
+    "github:simonsmh/telegram-bili-feed-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "243249039",
+      "canonicalUrl": "https://github.com/simonsmh/telegram-bili-feed-helper"
+    },
+    "github:siroine/bilimessagepush": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "927811645",
+      "canonicalUrl": "https://github.com/Siroine/biliMessagePush"
+    },
+    "github:sk-415/bilireq": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "387096347",
+      "canonicalUrl": "https://github.com/SK-415/bilireq"
+    },
+    "github:sk-415/harukabot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "304106310",
+      "canonicalUrl": "https://github.com/SK-415/HarukaBot"
+    },
+    "github:skyblue997/biliraku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "973507729",
+      "canonicalUrl": "https://github.com/SkyBlue997/BiliRaku"
+    },
+    "github:skyblue997/bilithemerush": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "1002098518",
+      "canonicalUrl": "https://github.com/SkyBlue997/BiliThemeRush"
+    },
+    "github:snoopy1866/bilibili-danmu-block-list": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "906963324",
+      "canonicalUrl": "https://github.com/wtwang1998/bilibili-danmu-block-list"
+    },
+    "github:snowraincloud/bilibili-blacklist": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "863941773",
+      "canonicalUrl": "https://github.com/snowraincloud/Bilibili-blacklist"
+    },
+    "github:soingsaika/bilibilisonghime": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "467723022",
+      "canonicalUrl": "https://github.com/SoingSaika/BiliBiliSongHime"
+    },
+    "github:sooniter/tampermonkey-removeprefix-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "515052441",
+      "canonicalUrl": "https://github.com/SoonIter/tampermonkey-removePrefix-bilibili"
+    },
+    "github:spacexc/re-wearbili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "625249285",
+      "canonicalUrl": "https://github.com/SpaceXC/Re-WearBili"
+    },
+    "github:starknt/tiny-bilibili-ws": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "541609981",
+      "canonicalUrl": "https://github.com/starknt/tiny-bilibili-ws"
+    },
+    "github:stevenjoezhang/bilibili-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "132638127",
+      "canonicalUrl": "https://github.com/stevenjoezhang/bilibili-downloader"
+    },
+    "github:stubborn-one/bilibili-live-processor": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1042017454",
+      "canonicalUrl": "https://github.com/Stubborn-one/bilibili-live-processor"
+    },
+    "github:sudoskys/tool-asoul-music": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "481174404",
+      "canonicalUrl": "https://github.com/sudoskys/Tool-Asoul-Music"
+    },
+    "github:summerkirakira/bilirecorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "540963287",
+      "canonicalUrl": "https://github.com/summerkirakira/biliRecorder"
+    },
+    "github:summerliu95/bili-fav-sniffer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "508644734",
+      "canonicalUrl": "https://github.com/SummerLiu95/bili-fav-sniffer"
+    },
+    "github:summonhim/koishi-plugin-bili-parser": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "798271900",
+      "canonicalUrl": "https://github.com/SummonHIM/koishi-plugin-bili-parser"
+    },
+    "github:suzhelan/bilicompose": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "959124624",
+      "canonicalUrl": "https://github.com/linzhelan/BiliCompose"
+    },
+    "github:synrgb/bilibili-easycopy": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "628596245",
+      "canonicalUrl": "https://github.com/MehverSynRGB/BiliBili-EasyCopy"
+    },
+    "github:taimiao/bili_ticket_monitor": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "865470829",
+      "canonicalUrl": "https://github.com/TaiMiao/Bili_Ticket_Monitor"
+    },
+    "github:tanghz17/bilidata": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "364589086",
+      "canonicalUrl": "https://github.com/TANGhz17/BiliData"
+    },
+    "github:taosky/bilimini": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "169688367",
+      "canonicalUrl": "https://github.com/Taosky/BiliMini"
+    },
+    "github:tdk1969/nonebot_plugin_bilibilibot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "467297901",
+      "canonicalUrl": "https://github.com/TDK1969/nonebot_plugin_bilibilibot"
+    },
+    "github:tenyachannel/bilivts": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "515613647",
+      "canonicalUrl": "https://github.com/TenyaChannel/biliVTS"
+    },
+    "github:the1812/bilibili-evolved": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "141104618",
+      "canonicalUrl": "https://github.com/the1812/Bilibili-Evolved"
+    },
+    "github:timerring/bilispeedup": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1100341202",
+      "canonicalUrl": "https://github.com/timerring/BiliSpeedUp"
+    },
+    "github:timerring/bilitool": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "912694088",
+      "canonicalUrl": "https://github.com/timerring/bilitool"
+    },
+    "github:timerring/bilive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "831745006",
+      "canonicalUrl": "https://github.com/timerring/bilive"
+    },
+    "github:tiqwq/meowbili-for-zepp-os": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "843819432",
+      "canonicalUrl": "https://github.com/tiqwq/MeowBili-For-Zepp-OS"
+    },
+    "github:tiyaanlite/bilicenter": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "333814461",
+      "canonicalUrl": "https://github.com/TiyaAnlite/BiliCenter"
+    },
+    "github:tjxwork/bilibili_blocked_videos_by_tags": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "728462712",
+      "canonicalUrl": "https://github.com/tjxwork/bilibili_blocked_videos_by_tags"
+    },
+    "github:tllwtg/bilibili-recommender": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "894996028",
+      "canonicalUrl": "https://github.com/tLLWtG/bilibili-Recommender"
+    },
+    "github:tnxg/bilibili_live_stream": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "984687626",
+      "canonicalUrl": "https://github.com/TNXG/bilibili_live_stream"
+    },
+    "github:todo-proj/tikbili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "665026421",
+      "canonicalUrl": "https://github.com/todo-proj/TikBili"
+    },
+    "github:touchfriend/bilibilimapp": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "996796621",
+      "canonicalUrl": "https://github.com/TouchFriend/BiliBiliMApp"
+    },
+    "github:touchfriend/bilibilitweak": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "996771172",
+      "canonicalUrl": "https://github.com/TouchFriend/BiliBiliTweak"
+    },
+    "github:trychen/bilibili-comment-checker": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "535304420",
+      "canonicalUrl": "https://github.com/trychen/bilibili-comment-checker"
+    },
+    "github:tsuk1ko/bilibili-live-chat": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:tuntun0609/tun-bili-tool": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "530119198",
+      "canonicalUrl": "https://github.com/tuntun0609/tun-bili-tool"
+    },
+    "github:tyokyo320/bilibili-downloader": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "339345213",
+      "canonicalUrl": "https://github.com/aaron9610/bilibili-downloader"
+    },
+    "github:uncharity/clickease-for-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "925316991",
+      "canonicalUrl": "https://github.com/uncharity/ClickEase-for-Bilibili"
+    },
+    "github:unluckyninja/worker-bilibili-discord": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "541581150",
+      "canonicalUrl": "https://github.com/UnluckyNinja/worker-bilibili-discord"
+    },
+    "github:unsplashz/bili-qq-bot": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1127733126",
+      "canonicalUrl": "https://github.com/UnsplashZ/SubX-bot"
+    },
+    "github:uyoungco/puppeteer-bilibili-up-dynamic": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "390618231",
+      "canonicalUrl": "https://github.com/uyoungco/puppeteer-bilibili-up-dynamic"
+    },
+    "github:valkjsaaa/auto-bilibili-recorder": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "336495051",
+      "canonicalUrl": "https://github.com/valkjsaaa/auto-bilibili-recorder"
+    },
+    "github:vandeefeng/bili-tui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1064711575",
+      "canonicalUrl": "https://github.com/VandeeFeng/bili-tui"
+    },
+    "github:variante/nonebot-plugin-bilibili-notifier": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "779035567",
+      "canonicalUrl": "https://github.com/Variante/nonebot-plugin-bilibili-notifier"
+    },
+    "github:varieget/bilibili-ws-client": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "466110993",
+      "canonicalUrl": "https://github.com/varieget/bilibili-ws-client"
+    },
+    "github:vespa314/bilibili-api": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "20112114",
+      "canonicalUrl": "https://github.com/Vespa314/bilibili-api"
+    },
+    "github:vindenchen/bilibilidecode": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "502046700",
+      "canonicalUrl": "https://github.com/VindenChen/BilibiliDecode"
+    },
+    "github:vinouno/bilibilidanmucrawler": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "622414414",
+      "canonicalUrl": "https://github.com/vinouno/BilibiliDanmuCrawler"
+    },
+    "github:vruses/bili-api-interceptor": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "969136425",
+      "canonicalUrl": "https://github.com/vruses/beefreely"
+    },
+    "github:vst93/bili-fm": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "902331310",
+      "canonicalUrl": "https://github.com/vst93/bili-fm"
+    },
+    "github:vtb-link/bianka": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "704823519",
+      "canonicalUrl": "https://github.com/VTB-LINK/bianka"
+    },
+    "github:warma10032/videoadguard": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "954020209",
+      "canonicalUrl": "https://github.com/ZeroTang05/VideoAdGuard"
+    },
+    "github:watererquan/bilidown-gui": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "963803086",
+      "canonicalUrl": "https://github.com/LunaShiori/BiliDown-GUI"
+    },
+    "github:well2333/bilichat-request": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "896567159",
+      "canonicalUrl": "https://github.com/Well2333/bilichat-request"
+    },
+    "github:well2333/nonebot-plugin-bilichat": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "623330796",
+      "canonicalUrl": "https://github.com/Well2333/nonebot-plugin-bilichat"
+    },
+    "github:wenshancheng/bilibili-tasks": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "751907006",
+      "canonicalUrl": "https://github.com/wenshancheng/BiliBili-tasks"
+    },
+    "github:wep-56/bilicard": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1142229222",
+      "canonicalUrl": "https://github.com/WEP-56/BIliCard"
+    },
+    "github:wherewhere/hexo-tag-bilibili-card": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "808517689",
+      "canonicalUrl": "https://github.com/wherewhere/hexo-tag-bilibili-card"
+    },
+    "github:whimmey/bilibilitimer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "626986729",
+      "canonicalUrl": "https://github.com/Whimmey/BiliBiliTimer"
+    },
+    "github:whiteminds/liveautorecord": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "130979007",
+      "canonicalUrl": "https://github.com/WhiteMinds/LiveAutoRecord"
+    },
+    "github:whte97284-hue/bilispeed": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1108818299",
+      "canonicalUrl": "https://github.com/whte97284-hue/Bilispeed"
+    },
+    "github:whuihuan/powertoysrun-bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "888327435",
+      "canonicalUrl": "https://github.com/Whuihuan/PowerToysRun-Bilibili"
+    },
+    "github:windowsair/bilibili_danmaku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "473659829",
+      "canonicalUrl": "https://github.com/windowsair/bilibili_danmaku"
+    },
+    "github:winfxk/bilibilivideomerger": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1019226249",
+      "canonicalUrl": "https://github.com/WinfXK/BiliBiliVideoMerger"
+    },
+    "github:withsalt/bilibililivetools": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "211287234",
+      "canonicalUrl": "https://github.com/withsalt/BilibiliLiveTools"
+    },
+    "github:wojiangkuanglong/bilibili-lucky": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "623267560",
+      "canonicalUrl": "https://github.com/wojiangkuanglong/bilibili-lucky"
+    },
+    "github:wood3n/biu": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "665121517",
+      "canonicalUrl": "https://github.com/wood3n/biu"
+    },
+    "github:wuko233/bili-follow-cleaner": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "986691578",
+      "canonicalUrl": "https://github.com/wuko233/bili-follow-cleaner"
+    },
+    "github:wxsms/bilibili-video2mp3": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "442733420",
+      "canonicalUrl": "https://github.com/wxsms/bilibili-video2mp3"
+    },
+    "github:wy3057/bilibili-comment": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1027776139",
+      "canonicalUrl": "https://github.com/wy3057/bilibili-comment"
+    },
+    "github:wyatt1026/bilibilidailyup": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "524953797",
+      "canonicalUrl": "https://github.com/Wyatt1026/BilibiliDailyUp"
+    },
+    "github:wzy403/bilismartskip": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1034175977",
+      "canonicalUrl": "https://github.com/wzy403/BiliSmartSkip"
+    },
+    "github:x-dr/bilive24h": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "646438380",
+      "canonicalUrl": "https://github.com/x-dr/bilive24h"
+    },
+    "github:xbclub/bilibilidanmurobot": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "520798344",
+      "canonicalUrl": "https://github.com/xbclub/BilibiliDanmuRobot"
+    },
+    "github:xfangfang/wiliwili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "330355479",
+      "canonicalUrl": "https://github.com/xfangfang/wiliwili"
+    },
+    "github:xfgryujk/blivechat": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "187993487",
+      "canonicalUrl": "https://github.com/xfgryujk/blivechat"
+    },
+    "github:xfgryujk/bliveproxy": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "318535508",
+      "canonicalUrl": "https://github.com/xfgryujk/bliveproxy"
+    },
+    "github:xiangye277/bilihealth-scan": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "996682909",
+      "canonicalUrl": "https://github.com/xiangye277/BiliHealth-Scan"
+    },
+    "github:xiaoan-1/bilibili-ordersong-plugin": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "492467002",
+      "canonicalUrl": "https://github.com/xiaoan-1/bilibili-ordersong-plugin"
+    },
+    "github:xiaofeitm233/bilibili-newsfeed-theme": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "511353101",
+      "canonicalUrl": "https://github.com/xiaofeiTM233/bilibili-newsfeed-theme"
+    },
+    "github:xiaokanla/batch-download-bilibili-playlists": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1120866108",
+      "canonicalUrl": "https://github.com/xiaokanla/Batch-download-Bilibili-playlists"
+    },
+    "github:xiaokexiang/bilibili_api": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "359863271",
+      "canonicalUrl": "https://github.com/xiaokexiang/bilibili_api"
+    },
+    "github:xiaomiku01/bili-fans-medal-box": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "518356564",
+      "canonicalUrl": "https://github.com/XiaoMiku01/bili-fans-medal-box"
+    },
+    "github:xiaomiku01/bilibili-archiver": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "949551172",
+      "canonicalUrl": "https://github.com/XiaoMiku01/bilibili-archiver"
+    },
+    "github:xiaomiku01/biliup-go": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "543211171",
+      "canonicalUrl": "https://github.com/XiaoMiku01/biliup-go"
+    },
+    "github:xiaomiku01/fansmedalhelper": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "495846831",
+      "canonicalUrl": "https://github.com/XiaoMiku01/fansMedalHelper"
+    },
+    "github:xiaoyaocz/biliuwp-lite": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "284413000",
+      "canonicalUrl": "https://github.com/xiaoyaocz/biliuwp-lite"
+    },
+    "github:xiaye13579/bbll": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "577114960",
+      "canonicalUrl": "https://github.com/xiaye13579/BBLL"
+    },
+    "github:xinrea/bili-shadowreplay": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "625141753",
+      "canonicalUrl": "https://github.com/powerlive-io/bili-shadowreplay"
+    },
+    "github:xinrea/bilimessengerelectron": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "402946381",
+      "canonicalUrl": "https://github.com/powerlive-io/bili-messenger"
+    },
+    "github:xl8z/bilibili_bilivechat.js": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "494225893",
+      "canonicalUrl": "https://github.com/XL8Z/BiliBili_BiLiveChat.js"
+    },
+    "github:xlz122/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "556270952",
+      "canonicalUrl": "https://github.com/xlz122/bilibili"
+    },
+    "github:xlz122/bilibili-server": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "558254901",
+      "canonicalUrl": "https://github.com/xlz122/bilibili-server"
+    },
+    "github:xlzy520/bili-short-url": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xlzy520/bilibili-img-uploader": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xlzy520/picgo-plugin-bilibili": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xlzy520/typora-plugin-bilibili": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xmcp/pakku.js": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "83450261",
+      "canonicalUrl": "https://github.com/xmcp/pakku.js"
+    },
+    "github:xuejianxianzun/bilibili-live-push-qq": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xuuuuu04/bilibilisummary": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:xuzhb24/biliplayer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "465953579",
+      "canonicalUrl": "https://github.com/xuzhb24/BiliPlayer"
+    },
+    "github:xvhuan/qtmdbili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "781029228",
+      "canonicalUrl": "https://github.com/xvhuan/qtmdBili"
+    },
+    "github:xxcdd/bilibilikeeper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "961386454",
+      "canonicalUrl": "https://github.com/xxcdd/BilibiliKeeper"
+    },
+    "github:yang-shuohao/bilibili-enhancer": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1016023044",
+      "canonicalUrl": "https://github.com/yang-shuohao/bilibili-enhancer"
+    },
+    "github:yanstu/bilibiliblock": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "986786692",
+      "canonicalUrl": "https://github.com/yanstu/BilibiliBlock"
+    },
+    "github:yanyvpingsheng/bilisdk": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "520957258",
+      "canonicalUrl": "https://github.com/yanyvpingsheng/biliSDK"
+    },
+    "github:yaobiao131/downkyicore": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "723386132",
+      "canonicalUrl": "https://github.com/yaobiao131/downkyicore"
+    },
+    "github:yaocccc/bilibili_live_tui": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "507950393",
+      "canonicalUrl": "https://github.com/yaocccc/bilibili_live_tui"
+    },
+    "github:yaoxi-std/bilibili-bangumi-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "486182459",
+      "canonicalUrl": "https://github.com/yaoxi-std/bilibili-bangumi-downloader"
+    },
+    "github:yezc/bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "494437281",
+      "canonicalUrl": "https://github.com/YeZC/bilibili"
+    },
+    "github:yi-luo-hua/bilibilicommentscrawler": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "1113007177",
+      "canonicalUrl": "https://github.com/Yi-luo-hua/BilibiliCrawler"
+    },
+    "github:yichengchen/atv-bilibili-demo": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "352088293",
+      "canonicalUrl": "https://github.com/yichengchen/ATV-Bilibili-demo"
+    },
+    "github:yielde/bilibili-mac": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "833058321",
+      "canonicalUrl": "https://github.com/yielde/bilibili-mac"
+    },
+    "github:yixiaojiu/bilibili-bangumi-component": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "750129018",
+      "canonicalUrl": "https://github.com/yixiaojiu/bilibili-bangumi-component"
+    },
+    "github:yjqiang/bili2.0": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "140419062",
+      "canonicalUrl": "https://github.com/yjqiang/bili2.0"
+    },
+    "github:youguang-zhou/bilibili-dl": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "478837507",
+      "canonicalUrl": "https://github.com/Youguang-Zhou/bilibili-dl"
+    },
+    "github:youky1/bilibili-save-nodejs": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "482500163",
+      "canonicalUrl": "https://github.com/Youky1/bilibili-save-nodejs"
+    },
+    "github:yu1745/bili-dl": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "561389474",
+      "canonicalUrl": "https://github.com/yu1745/bili-dl"
+    },
+    "github:yujincheng08/biliroaming": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "228162278",
+      "canonicalUrl": "https://github.com/yujincheng08/BiliRoaming"
+    },
+    "github:yunhuanyx/bililivenotification": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "501216035",
+      "canonicalUrl": "https://github.com/yunhuanyx/biliLiveNotification"
+    },
+    "github:yusitong1999/bilibilimemory": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "478350249",
+      "canonicalUrl": "https://github.com/YuSitong1999/BilibiliMemory"
+    },
+    "github:yutto-dev/yutto": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "363690519",
+      "canonicalUrl": "https://github.com/yutto-dev/yutto"
+    },
+    "github:yuvenhol/bilibili-quiz-slover": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "868050326",
+      "canonicalUrl": "https://github.com/yuvenhol/bilibili-quiz-slover"
+    },
+    "github:ywmoyue/biliuwp-lite": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "570922176",
+      "canonicalUrl": "https://github.com/ywmoyue/biliuwp-lite"
+    },
+    "github:yxc0915/gptforbilibililive": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "672298536",
+      "canonicalUrl": "https://github.com/yxc0915/GPTForBiliBiliLive"
+    },
+    "github:yzz-s/bilibili-batch-operation-tool": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1006864166",
+      "canonicalUrl": "https://github.com/YZz-S/Bilibili-batch-operation-tool"
+    },
+    "github:zarosmm/obs-bilibili-stream": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "1026058663",
+      "canonicalUrl": "https://github.com/Zarosmm/obs-bilibili-stream"
+    },
+    "github:zeal-l/bilibili-manga-downloader": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "589074509",
+      "canonicalUrl": "https://github.com/Zeal-L/BiliBili-Manga-Downloader"
+    },
+    "github:zerodream-cn/bilibili-ctl-web": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "851592593",
+      "canonicalUrl": "https://github.com/ZeroDream-CN/bilibili-ctl-web"
+    },
+    "github:zeromi-studio/biliins": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "989663529",
+      "canonicalUrl": "https://github.com/ZeroMi-Studio/BiliIns"
+    },
+    "github:zhangmingzhao1/streamerhelper": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "203414012",
+      "canonicalUrl": "https://github.com/StreamerHelper/web-server"
+    },
+    "github:zhelincheng/bilibili-downloader": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:zhimingshenjun/dd_monitor": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "328423320",
+      "canonicalUrl": "https://github.com/zhimingshenjun/DD_Monitor"
+    },
+    "github:zhw2590582/bilibili-live-recorder": {
+      "status": "archived",
+      "reason": "github_archived",
+      "httpStatus": 200,
+      "projectId": "497837177",
+      "canonicalUrl": "https://github.com/zhw2590582/bilibili-live-recorder"
+    },
+    "github:ziazusa/bili-video-merger": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:zimoyin/bilibiliapi": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "519959895",
+      "canonicalUrl": "https://github.com/zimoyin/BilibiliAPI"
+    },
+    "github:zjkwdy/bili_app_splash": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "363614014",
+      "canonicalUrl": "https://github.com/zjkwdy/bili_app_splash"
+    },
+    "github:zmh-program/bilibili-stats": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "619894742",
+      "canonicalUrl": "https://github.com/zmh-program/bilibili-stats"
+    },
+    "github:zoubenjia/bilibili-danmu-reader": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "github:zsakvo/bili-screenshot-helper": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "633261032",
+      "canonicalUrl": "https://github.com/zsakvo/bili-screenshot-helper"
+    },
+    "github:zsakvo/bilimusic": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "676202222",
+      "canonicalUrl": "https://github.com/zsakvo/BiliMusic"
+    },
+    "github:zuiho1595440844/zuiho_bilibili": {
+      "status": "moved",
+      "reason": "github_permanent_id_redirect",
+      "httpStatus": 200,
+      "projectId": "463730111",
+      "canonicalUrl": "https://github.com/zuiho-gu/zuiho_bilibili"
+    },
+    "github:zweix123/bilibiliprogressbar": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "527431168",
+      "canonicalUrl": "https://github.com/zweix123/BilibiliProgressBar"
+    },
+    "github:zxc7563598/php-bilibili-danmu": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "883070111",
+      "canonicalUrl": "https://github.com/zxc7563598/php-bilibili-danmu"
+    },
+    "github:zyphrzero/bilihardcore_ai": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "996584432",
+      "canonicalUrl": "https://github.com/ZyphrZero/bilihardcore_ai"
+    },
+    "github:zyzsdy/biliroku": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "37306015",
+      "canonicalUrl": "https://github.com/zyzsdy/biliroku"
+    },
+    "github:zzseki/qchatgpt_plugin_dynamic_bilibili": {
+      "status": "active",
+      "reason": "public_repository",
+      "httpStatus": 200,
+      "projectId": "866385822",
+      "canonicalUrl": "https://github.com/zzseki/QChatGPT_Plugin_Dynamic_Bilibili"
+    },
+    "greasyfork:21416": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "21416"
+    },
+    "greasyfork:25718": {
+      "status": "discontinued",
+      "reason": "maintainer_notice",
+      "httpStatus": 200,
+      "projectId": "25718",
+      "evidenceUrl": "https://greasyfork.org/zh-CN/scripts/25718"
+    },
+    "greasyfork:30367": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "30367"
+    },
+    "greasyfork:372289": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "372289"
+    },
+    "greasyfork:374894": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "374894"
+    },
+    "greasyfork:378513": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "378513"
+    },
+    "greasyfork:384723": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "384723"
+    },
+    "greasyfork:387120": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "387120"
+    },
+    "greasyfork:395456": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "395456"
+    },
+    "greasyfork:395575": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "395575"
+    },
+    "greasyfork:396032": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "396032"
+    },
+    "greasyfork:398500": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "398500"
+    },
+    "greasyfork:398655": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "398655"
+    },
+    "greasyfork:406048": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "406048"
+    },
+    "greasyfork:408526": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "408526"
+    },
+    "greasyfork:411092": {
+      "status": "deprecated",
+      "reason": "greasyfork_author_deprecated",
+      "httpStatus": 200,
+      "projectId": "411092"
+    },
+    "greasyfork:413228": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "413228"
+    },
+    "greasyfork:418195": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "418195"
+    },
+    "greasyfork:422227": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "422227"
+    },
+    "greasyfork:425696": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "425696"
+    },
+    "greasyfork:428222": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "428222"
+    },
+    "greasyfork:428453": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "428453"
+    },
+    "greasyfork:428746": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "428746"
+    },
+    "greasyfork:428895": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "428895"
+    },
+    "greasyfork:429152": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "429152"
+    },
+    "greasyfork:429205": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "429205"
+    },
+    "greasyfork:429846": {
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
+      "firstNotFoundDay": "2026-12-10"
+    },
+    "greasyfork:432283": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "432283"
+    },
+    "greasyfork:435623": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "435623"
+    },
+    "greasyfork:435942": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "435942"
+    },
+    "greasyfork:437528": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "437528"
+    },
+    "greasyfork:437941": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "437941"
+    },
+    "greasyfork:438461": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "438461"
+    },
+    "greasyfork:439169": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "439169"
+    },
+    "greasyfork:441403": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "441403"
+    },
+    "greasyfork:454784": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "454784"
+    },
+    "greasyfork:524897": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "524897"
+    },
+    "greasyfork:528706": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "528706"
+    },
+    "greasyfork:530702": {
+      "status": "active",
+      "reason": "public_script",
+      "httpStatus": 200,
+      "projectId": "530702"
+    }
+  }
+}
