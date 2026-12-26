@@ -4,6 +4,7 @@
 [![项目状态巡检](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
 [![在线清单](https://img.shields.io/badge/在线清单-bilibili.devs.dev-fb7299.svg)](https://bilibili.devs.dev/)
+[![最新版本](https://img.shields.io/github/v/release/degen-era/awesome-bilibili-extra)](https://github.com/degen-era/awesome-bilibili-extra/releases)
 
 B 站的浏览器扩展、油猴脚本和第三方客户端，收在这里。去广告、下载视频、刷直播、换个客户端看，按用途翻就行。
 
@@ -32,7 +33,8 @@ Browser extensions, userscripts and third-party clients for Bilibili, grouped by
 
 - 定期把全部条目查一遍：删库、归档的直接删，不留历史；改名、迁移的改链接和名称；
 - 上游超过 90 天没更新的先在清单里藏起来（详情页还在，会标注），恢复更新后自动回来；
-- 新项目核验过再合并，合并后站点自动更新。
+- 新项目核验过再合并，合并后站点自动更新；
+- 列表变更走 [GitHub Release](https://github.com/degen-era/awesome-bilibili-extra/releases) 发版：新增收录升 minor，隐藏/恢复显示、删除、迁移升 patch，每版 changelog 逐条列明变了哪些项目。纯时间流逝新隐藏的项目由每周二的定时发版抓取。
 
 ## 数据怎么放
 

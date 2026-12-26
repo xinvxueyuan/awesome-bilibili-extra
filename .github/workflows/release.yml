@@ -1,0 +1,110 @@
+name: Release
+
+# 列表变更走发版：新增收录升 minor，隐藏/恢复显示/删除/迁移/改名升 patch，
+# changelog 逐条列明（src/release-changelog.js 对比上一版 tag 生成）。
+# - push main 改 projects/**：新增/删除/迁移的 PR 合并后立即发版；
+#   enrich 只改 detail 且没有隐藏翻转时脚本判定无列表变更，跳过不刷版。
+# - 每周二定时：90 天隐藏是构建时按日期算的（lib/projects.ts），纯时间
+#   流逝也会新隐藏一批、且没有新提交，靠定时跑抓（pages 周二 03:47 UTC
+#   重建站点，本 workflow 04:17 UTC 跟上发版；无变化自动跳过）。
+# - 手动 dispatch：可指定 bump 或 force 强发一版。
+# 本 workflow 只打 tag + 建 Release，从不往 main 提交，不会循环触发。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/**'
+  schedule:
+    - cron: '17 4 * * 2' # 每周二 04:17 UTC
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: '版本递增方式（auto=有新增升 minor，其余 patch）'
+        type: choice
+        options: [auto, minor, patch]
+        default: auto
+      force:
+        description: '无列表变更也强发一版'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'degen-era/awesome-bilibili-extra'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # 需要全部 tag 与历史做两版对比
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      # 上次运行若在 tag 已推、Release 未建时中断，先补建那一版，
+      # 否则下一版对比基线会跳过它、changelog 漏记。
+      - name: 补建未完成的上一版
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          latest=$(git tag --list 'v*.*.*' --sort=-v:refname | head -n 1)
+          if [ -n "$latest" ] \
+            && git tag -l "$latest" --format='%(contents)' | grep -q 'awesome-bilibili-extra release' \
+            && ! gh release view "$latest" >/dev/null 2>&1; then
+            prev=$(git tag --list 'v*.*.*' --sort=-v:refname | sed -n '2p')
+            tag_date=$(git tag -l "$latest" --format='%(taggerdate:short)')
+            echo "补建 $latest（上一版 ${prev:-无}，打标日 $tag_date）"
+            node src/release-changelog.js \
+              --prev-tag "${prev:-none}" --version "${latest#v}" \
+              --ref "$latest" --date "$tag_date" --force \
+              --notes-out "$RUNNER_TEMP/recovery-notes.md"
+            gh release create "$latest" --title "$latest" \
+              --notes-file "$RUNNER_TEMP/recovery-notes.md" --verify-tag
+          else
+            echo '无未完成版本'
+          fi
+
+      - name: 计算本版变更与版本号
+        id: plan
+        env:
+          BUMP: ${{ inputs.bump || 'auto' }}
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          args=(--bump "$BUMP" --notes-out "$RUNNER_TEMP/release-notes.md")
+          if [ "$FORCE" = 'true' ]; then args+=(--force); fi
+          node src/release-changelog.js "${args[@]}"
+
+      - name: 无列表变更，跳过发版
+        if: steps.plan.outputs.should_release != 'true'
+        run: echo '与上一版相比无新增/隐藏/恢复/删除/迁移，不发版。' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 打 tag 并创建 Release
+        if: steps.plan.outputs.should_release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.plan.outputs.tag }}
+          TITLE: ${{ steps.plan.outputs.title }}
+          NOTES: ${{ steps.plan.outputs.notes_file }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # annotated tag：打标日期即本版隐藏评估日，下一版据此对比，
+          # 同一 commit 上隔周打的新 tag 也能正确算出新隐藏的条目。
+          git tag -a "$TAG" -m "release: $TAG" \
+            -m 'awesome-bilibili-extra release' \
+            -m 'Signed-off-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+          git push origin "$TAG"
+          gh release create "$TAG" --title "$TITLE" \
+            --notes-file "$NOTES" --verify-tag
+          {
+            echo "## 已发版 $TITLE"
+            echo
+            cat "$NOTES"
+          } >> "$GITHUB_STEP_SUMMARY"
