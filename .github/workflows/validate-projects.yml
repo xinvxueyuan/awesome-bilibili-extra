@@ -7,6 +7,8 @@ on:
       - 'projects/**'
       - 'schema/**'
       - 'src/validate-projects.js'
+      - 'src/release-changelog.js'
+      - 'test/release-changelog.test.js'
       - 'app/**'
       - 'components/**'
       - 'lib/**'
@@ -15,12 +17,15 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - '.github/workflows/validate-projects.yml'
+      - '.github/workflows/release.yml'
   push:
     branches: [main]
     paths:
       - 'projects/**'
       - 'schema/**'
       - 'src/validate-projects.js'
+      - 'src/release-changelog.js'
+      - 'test/release-changelog.test.js'
       - 'app/**'
       - 'components/**'
       - 'lib/**'
@@ -42,5 +47,6 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --ignore-scripts --no-audit
+      - run: node --test test/release-changelog.test.js
       - run: node src/validate-projects.js
       - run: npm run build-site

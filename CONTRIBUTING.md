@@ -49,4 +49,13 @@ projects/<slug>/
 - 超过 90 天没更新的项目会先在清单里藏起来，恢复更新后自动回来；`staleExempt` 是维护者用的豁免字段，投稿时别填。
 - 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`npm ci` 后 `npm run dev`；构建静态站：`npm run build-site`（产物在 `out/`）。
 
+## 发版
+
+不用投稿人操心：PR 合并后自动发版（`.github/workflows/release.yml`）。
+
+- 新增收录升 minor（如 v1.1.0 → v1.2.0）；隐藏/恢复显示、删除、迁移、改名升 patch（如 v1.2.0 → v1.2.1）；
+- 每版 changelog 对比上一版 tag 自动生成，逐条列明新增/新隐藏/恢复显示/删除/迁移的项目；
+- enrich 周更只刷新详情数据、没有隐藏翻转时不发版，避免刷版；纯时间流逝跨过 90 天新隐藏的项目，由每周二定时发版抓取；
+- 维护者也可手动触发 Release workflow，指定 bump 或 force 强发一版。
+
 就这些，谢谢。
